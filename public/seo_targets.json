@@ -161,6 +161,12 @@
       "seed": "qwen api"
     },
     {
+      "query": "token cost claude",
+      "score": 1251,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
       "query": "llm cost per task",
       "score": 1250,
       "source": "google_us_autocomplete",
@@ -197,14 +203,8 @@
       "seed": "gemma api"
     },
     {
-      "query": "token cost claude",
-      "score": 1250,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
       "query": "token cost calculator",
-      "score": 1200,
+      "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
@@ -233,6 +233,12 @@
       "seed": "gemma api"
     },
     {
+      "query": "token cost ai",
+      "score": 850,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
       "query": "llama api key free",
       "score": 800,
       "source": "google_us_autocomplete",
@@ -251,14 +257,8 @@
       "seed": "qwen api"
     },
     {
-      "query": "token cost ai",
-      "score": 750,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
-      "query": "llm cost vs performance",
-      "score": 700,
+      "query": "llm cost vs performance chart",
+      "score": 651,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
@@ -270,12 +270,18 @@
     },
     {
       "query": "deepseek api cost",
+      "score": 603,
+      "source": "google_us_autocomplete",
+      "seed": "deepseek api"
+    },
+    {
+      "query": "deepseek api platform",
       "score": 602,
       "source": "google_us_autocomplete",
       "seed": "deepseek api"
     },
     {
-      "query": "llm cost vs performance chart",
+      "query": "llm cost autopilot",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
@@ -285,12 +291,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "llm api pricing"
-    },
-    {
-      "query": "claude api pricing vs subscription",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "claude api pricing"
     }
   ]
 }
