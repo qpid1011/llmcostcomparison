@@ -270,12 +270,18 @@
     },
     {
       "query": "deepseek api cost",
-      "score": 603,
+      "score": 604,
       "source": "google_us_autocomplete",
       "seed": "deepseek api"
     },
     {
       "query": "deepseek api platform",
+      "score": 603,
+      "source": "google_us_autocomplete",
+      "seed": "deepseek api"
+    },
+    {
+      "query": "deepseek api login",
       "score": 602,
       "source": "google_us_autocomplete",
       "seed": "deepseek api"
@@ -285,12 +291,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
-    },
-    {
-      "query": "llm api pricing calculator",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "llm api pricing"
     }
   ]
 }
