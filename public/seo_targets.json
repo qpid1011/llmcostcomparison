@@ -119,6 +119,26 @@
         "anthropic"
       ],
       "quantization_note": "Anthropic Claude API rates apply separate prompt-caching write/read multipliers (up to 90% read discount on repeated system/RAG context) and 50% async Message Batches API discounts. Verify >200K extended context tiers."
+    },
+    {
+      "slug": "inference-cloud-pricing",
+      "nav_label": "Inference Clouds",
+      "target_query": "AI Inference Cloud Pricing (Groq, Together, Fireworks, DeepInfra, Baseten)",
+      "title": "AI Inference Cloud Pricing \u2014 Groq, Together AI, Fireworks & DeepInfra",
+      "h1": "AI Inference Cloud API Pricing Benchmark",
+      "lead": "Side-by-side $/1M token pricing across specialized open-weight inference clouds including Fireworks AI, Together AI, DeepInfra, Baseten, Nebius AI, SambaNova, Novita, and Hyperbolic.",
+      "match_mode": "providers",
+      "provider_ids": [
+        "fireworks_ai",
+        "together_ai",
+        "deepinfra",
+        "baseten",
+        "nebius",
+        "sambanova",
+        "novita",
+        "hyperbolic"
+      ],
+      "quantization_note": "Wafer-scale/ASIC providers (SambaNova, Groq, Cerebras) optimize ultra-low time-to-first-token and high tokens/sec, while GPU clouds (Together, Fireworks, DeepInfra, Baseten) offer broad FP8/BF16 catalog coverage and LoRA hosting."
     }
   ],
   "auto_promotions": [
@@ -139,6 +159,15 @@
       "trigger_score": 601,
       "trigger_source": "google_us_autocomplete",
       "live_models_verified": 10
+    },
+    {
+      "slug": "inference-cloud-pricing",
+      "iso_week": "2026-W49",
+      "promoted_at_utc": "2026-11-30 08:45 UTC",
+      "trigger_query": "groq api pricing free",
+      "trigger_score": 601,
+      "trigger_source": "google_us_autocomplete",
+      "live_models_verified": 111
     }
   ],
   "observed_gsc_queries": [
@@ -270,18 +299,12 @@
     },
     {
       "query": "deepseek api cost",
-      "score": 604,
-      "source": "google_us_autocomplete",
-      "seed": "deepseek api"
-    },
-    {
-      "query": "deepseek api platform",
       "score": 603,
       "source": "google_us_autocomplete",
       "seed": "deepseek api"
     },
     {
-      "query": "deepseek api login",
+      "query": "deepseek api platform",
       "score": 602,
       "source": "google_us_autocomplete",
       "seed": "deepseek api"
@@ -291,6 +314,12 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
+    },
+    {
+      "query": "llm api pricing calculator",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "llm api pricing"
     }
   ]
 }
