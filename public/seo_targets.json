@@ -245,21 +245,15 @@
     },
     {
       "query": "qwen api free",
-      "score": 1000,
+      "score": 950,
       "source": "google_us_autocomplete",
       "seed": "qwen api"
     },
     {
-      "query": "llm cost per token",
+      "query": "llama api key free",
       "score": 900,
       "source": "google_us_autocomplete",
-      "seed": "llm cost"
-    },
-    {
-      "query": "gemma api cost",
-      "score": 850,
-      "source": "google_us_autocomplete",
-      "seed": "gemma api"
+      "seed": "llama api"
     },
     {
       "query": "token cost ai",
@@ -268,13 +262,25 @@
       "seed": "token cost"
     },
     {
-      "query": "llama api key free",
-      "score": 800,
+      "query": "llm cost calculator",
+      "score": 801,
       "source": "google_us_autocomplete",
-      "seed": "llama api"
+      "seed": "llm cost"
     },
     {
-      "query": "llm cost calculator",
+      "query": "llm cost per token",
+      "score": 800,
+      "source": "google_us_autocomplete",
+      "seed": "llm cost"
+    },
+    {
+      "query": "gemma api cost",
+      "score": 800,
+      "source": "google_us_autocomplete",
+      "seed": "gemma api"
+    },
+    {
+      "query": "llm cost vs performance chart",
       "score": 750,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
@@ -286,40 +292,34 @@
       "seed": "qwen api"
     },
     {
-      "query": "llm cost vs performance chart",
-      "score": 651,
-      "source": "google_us_autocomplete",
-      "seed": "llm cost"
-    },
-    {
-      "query": "llm cost comparison chart",
-      "score": 650,
-      "source": "google_us_autocomplete",
-      "seed": "llm cost"
-    },
-    {
       "query": "deepseek api cost",
-      "score": 603,
+      "score": 604,
       "source": "google_us_autocomplete",
       "seed": "deepseek api"
     },
     {
       "query": "deepseek api platform",
+      "score": 603,
+      "source": "google_us_autocomplete",
+      "seed": "deepseek api"
+    },
+    {
+      "query": "llm cost comparison chart",
+      "score": 602,
+      "source": "google_us_autocomplete",
+      "seed": "llm cost"
+    },
+    {
+      "query": "deepseek api login",
       "score": 602,
       "source": "google_us_autocomplete",
       "seed": "deepseek api"
     },
     {
-      "query": "llm cost autopilot",
+      "query": "llm cost optimization",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
-    },
-    {
-      "query": "llm api pricing calculator",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "llm api pricing"
     }
   ]
 }
