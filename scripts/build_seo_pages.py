@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Closed-Loop Programmatic SEO & Multi-Day Price Trend Builder (v5.0) for LLMCostComparison.com."""
+"""Closed-Loop Programmatic SEO & Multi-Day Price Trend Builder (v5.5) for LLMCostComparison.com."""
 from __future__ import annotations
 
 from datetime import datetime, timezone
@@ -7,6 +7,11 @@ import html
 import json
 from pathlib import Path
 import re
+import sys
+
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from gsc_autopilot import ensure_root_favicon
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 PUBLIC_DIR = ROOT_DIR / "public"
@@ -62,9 +67,25 @@ def _load_history_metrics() -> dict[str, object]:
     }
 
 
+def _rate_sort_key(row: dict[str, object]) -> float:
+    blended = float(row.get("blended_per_1m_usd") or 0.0)
+    if blended > 0:
+        return blended
+    inp = float(row.get("input_per_1m_usd") or 0.0)
+    return inp if inp > 0 else 999.0
+
+
 def _match_models(models: list[dict[str, object]], page: dict[str, object]) -> list[dict[str, object]]:
-    chat = [m for m in models if str(m.get("tier")) != "Embedding" and float(m.get("blended_per_1m_usd") or 0) > 0]
     mode = str(page.get("match_mode") or "keyword")
+    if mode == "tier":
+        tname = str(page.get("tier_name") or "")
+        matched = [
+            m for m in models
+            if str(m.get("tier")) == tname
+            and (float(m.get("blended_per_1m_usd") or 0) > 0 or float(m.get("input_per_1m_usd") or 0) > 0)
+        ]
+        return sorted(matched, key=_rate_sort_key)
+    chat = [m for m in models if str(m.get("tier")) != "Embedding" and float(m.get("blended_per_1m_usd") or 0) > 0]
     if mode == "keyword":
         kws = [str(k).lower() for k in (page.get("keywords") or [])]
         matched = [m for m in chat if any(k in f"{m.get('family', '')} {m.get('model_name', '')} {m.get('model_id', '')}".lower() for k in kws)]
@@ -75,10 +96,10 @@ def _match_models(models: list[dict[str, object]], page: dict[str, object]) -> l
         pset, fset = {str(p) for p in (page.get("provider_ids") or [])}, {str(f) for f in (page.get("families") or [])}
         matched = [m for m in chat if str(m.get("provider_id")) in pset and str(m.get("family")) in fset]
     elif mode == "top_cheapest":
-        return sorted(chat, key=lambda r: float(r.get("blended_per_1m_usd") or 999.0))[: int(page.get("limit") or 40)]
+        return sorted(chat, key=_rate_sort_key)[: int(page.get("limit") or 40)]
     else:
         matched = []
-    return sorted(matched, key=lambda r: float(r.get("blended_per_1m_usd") or 999.0))
+    return sorted(matched, key=_rate_sort_key)
 
 
 def _render_table_rows(rows: list[dict[str, object]]) -> str:
@@ -97,9 +118,47 @@ def _render_table_rows(rows: list[dict[str, object]]) -> str:
     return "\n          ".join(out)
 
 
-def _build_subpage_ldjson(page: dict[str, object], rows: list[dict[str, object]], hist: dict[str, object], iso_str: str) -> str:
+def _resolve_subpage_keywords(page: dict[str, object], cfg: dict[str, object]) -> list[str]:
+    slug = str(page.get("slug") or "")
+    by_slug = cfg.get("queries_by_slug") or {}
+    picked: list[str] = []
+    seen: set[str] = set()
+    for raw in (by_slug.get(slug) or []):
+        q = str(raw).strip().lower()
+        if q and q not in seen:
+            picked.append(q)
+            seen.add(q)
+            if len(picked) >= 5:
+                return picked
+    stop = {"api", "pricing", "price", "vs", "llm", "ai", "cost", "comparison"}
+    tokens = {t for t in slug.split("-") if t and t not in stop}
+    for k in (page.get("keywords") or []):
+        tokens.add(str(k).lower())
+    for p in (page.get("provider_ids") or []):
+        tokens.add(str(p).replace("_", " ").replace("-ai", "").lower().strip())
+    for f in (page.get("families") or []):
+        tokens.add(str(f).lower())
+    if page.get("tier_name"):
+        tokens.add(str(page.get("tier_name")).lower())
+    if slug == "cheapest-llm-api":
+        tokens.update({"cheap", "cheapest", "llm cost", "llm api pricing", "token cost"})
+    for item in (cfg.get("observed_gsc_queries") or []):
+        q = str(item.get("query") if isinstance(item, dict) else item).strip().lower()
+        if q and q not in seen and any(tok and tok in q for tok in tokens):
+            picked.append(q)
+            seen.add(q)
+            if len(picked) >= 5:
+                break
+    if not picked:
+        picked.append(str(page.get("target_query") or page.get("h1") or slug).lower())
+    return picked[:5]
+
+
+def _build_subpage_ldjson(page: dict[str, object], rows: list[dict[str, object]], hist: dict[str, object],
+                          iso_str: str, cfg: dict[str, object]) -> str:
     url = f"{SITE_URL}{page['slug']}/"
     low, med, high = rows[0], rows[len(rows) // 2], rows[-1]
+    sub_kws = _resolve_subpage_keywords(page, cfg)
     q1 = (f"Across {len(rows)} verified endpoints on this benchmark, the lowest 3:1 blended rate is {_fmt_rate(low['blended_per_1m_usd'])}/1M tokens "
           f"({low['provider_name']} · {low['model_name']}: {_fmt_rate(low['input_per_1m_usd'])} input / {_fmt_rate(low['output_per_1m_usd'])} output), "
           f"versus page median {_fmt_rate(med['blended_per_1m_usd'])}/1M ({med['model_name']}) and upper-tier {_fmt_rate(high['blended_per_1m_usd'])}/1M ({high['model_name']}).")
@@ -109,7 +168,7 @@ def _build_subpage_ldjson(page: dict[str, object], rows: list[dict[str, object]]
     graph = {
         "@context": "https://schema.org",
         "@graph": [
-            {"@type": "Dataset", "name": str(page["h1"]), "url": url, "dateModified": iso_str,
+            {"@type": "Dataset", "name": str(page["h1"]), "url": url, "dateModified": iso_str, "keywords": sub_kws,
              "description": f"{page['lead']} Tracks {len(rows)} live endpoints starting at {_fmt_rate(low['blended_per_1m_usd'])}/1M blended across {hist['days']} daily snapshots.",
              "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{SITE_URL}llm_costs.json"}},
             {"@type": "BreadcrumbList", "itemListElement": [
@@ -151,18 +210,18 @@ SUBPAGE_CSS = "".join([
 
 
 def _render_subpage_html(page: dict[str, object], rows: list[dict[str, object]], all_pages: list[dict[str, object]],
-                         hist: dict[str, object], total_offers: int, iso_str: str) -> str:
+                         hist: dict[str, object], total_offers: int, iso_str: str, cfg: dict[str, object]) -> str:
     slug = str(page["slug"])
     canon = f"{SITE_URL}{slug}/"
     low, med, high = rows[0], rows[len(rows) // 2], rows[-1]
     provs = len({str(r.get("provider_id")) for r in rows})
-    desc = f"{page['lead']} Compare {len(rows)} live endpoints across {provs} providers starting at {_fmt_rate(low['blended_per_1m_usd'])}/1M blended, backed by {hist['days']} daily historical snapshots."
+    desc = f"{page['lead']} Compare {len(rows)} live endpoints across {provs} providers starting at {_fmt_rate(_rate_sort_key(low))}/1M blended, backed by {hist['days']} daily historical snapshots."
     in_m, out_m = 500.0, 150.0
     low_mo = in_m * float(low["input_per_1m_usd"]) + out_m * float(low["output_per_1m_usd"])
     med_mo = in_m * float(med["input_per_1m_usd"]) + out_m * float(med["output_per_1m_usd"])
     high_mo = in_m * float(high["input_per_1m_usd"]) + out_m * float(high["output_per_1m_usd"])
     save_pct = max(0, round((1.0 - (low_mo / high_mo)) * 100)) if high_mo > 0 else 0
-    ldjson = _build_subpage_ldjson(page, rows, hist, iso_str)
+    ldjson = _build_subpage_ldjson(page, rows, hist, iso_str, cfg)
     other_links = [f'<a class="res-box provider-link" href="/"><div class="fw-900">← Full LLM Cost Index</div><div class="fs-xs text-muted">All {total_offers} live endpoints &amp; 25 providers</div></a>'] + [
         f'<a class="res-box provider-link" href="/{_esc(p["slug"])}/"><div class="fw-900">{_esc(p["nav_label"])} →</div><div class="fs-xs text-muted">{_esc(p["target_query"])}</div></a>'
         for p in all_pages if p["slug"] != slug
@@ -290,9 +349,10 @@ def _inject_homepage_hub(cards: list[dict[str, object]], hist: dict[str, object]
 
 
 def build_all() -> dict[str, object]:
+    ensure_root_favicon(PUBLIC_DIR, rgb=(3, 105, 161))
     costs = json.loads(COSTS_PATH.read_text(encoding="utf-8"))
     cfg = json.loads(TARGETS_PATH.read_text(encoding="utf-8"))
-    pages = list(cfg.get("pages") or [])[: int(cfg.get("max_total_pages") or 15)]
+    pages = list(cfg.get("pages") or [])[: int(cfg.get("max_total_pages") or 30)]
     models = list(costs.get("models") or [])
     total_offers = int((costs.get("summary") or {}).get("curated_offers") or len(models))
     hist = _load_history_metrics()
@@ -307,16 +367,16 @@ def build_all() -> dict[str, object]:
             raise ValueError(f"Zero matching models for subpage {p.get('slug')}")
         out_dir = PUBLIC_DIR / str(p["slug"])
         out_dir.mkdir(parents=True, exist_ok=True)
-        (out_dir / "index.html").write_text(_render_subpage_html(p, rows, pages, hist, total_offers, iso_str), encoding="utf-8")
+        (out_dir / "index.html").write_text(_render_subpage_html(p, rows, pages, hist, total_offers, iso_str, cfg), encoding="utf-8")
         low = rows[0]
         cards.append({"slug": p["slug"], "nav_label": p["nav_label"], "count": len(rows),
-                      "low_rate": float(low["blended_per_1m_usd"]), "low_label": f"{low['provider_name']} · {low['model_name']}"})
+                      "low_rate": _rate_sort_key(low), "low_label": f"{low['provider_name']} · {low['model_name']}"})
         urls.append((f"{SITE_URL}{p['slug']}/", "0.85"))
 
     _inject_homepage_hub(cards, hist)
     url_xml = "\n".join(f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{day_str}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>{pr}</priority>\n  </url>" for u, pr in urls)
     SITEMAP_PATH.write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{url_xml}\n</urlset>\n', encoding="utf-8")
-    return {"pages_built": len(cards), "history_days": hist["days"], "sitemap_urls": len(urls), "subpages": cards}
+    return {"pages_built": len(cards), "history_days": hist["days"], "sitemap_urls": len(urls), "favicon": (PUBLIC_DIR / "favicon.ico").exists(), "subpages": cards}
 
 
 if __name__ == "__main__":
