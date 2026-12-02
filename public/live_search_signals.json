@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-02 01:42 UTC",
+  "updated_at_utc": "2026-12-02 03:10 UTC",
   "iso_week": "2026-W49",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -170,6 +170,12 @@
       "seed": "llm cost"
     },
     {
+      "query": "token cost calculator",
+      "score": 1251,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
       "query": "llm cost per task",
       "score": 1250,
       "source": "google_us_autocomplete",
@@ -188,6 +194,18 @@
       "seed": "token cost"
     },
     {
+      "query": "cheapest llm api provider",
+      "score": 950,
+      "source": "google_us_autocomplete",
+      "seed": "cheapest llm api"
+    },
+    {
+      "query": "token cost ai",
+      "score": 850,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
       "query": "llm cost calculator",
       "score": 801,
       "source": "google_us_autocomplete",
@@ -200,25 +218,13 @@
       "seed": "llm cost"
     },
     {
-      "query": "cheapest llm api provider",
+      "query": "llm cost vs performance chart",
       "score": 750,
-      "source": "google_us_autocomplete",
-      "seed": "cheapest llm api"
-    },
-    {
-      "query": "token cost ai",
-      "score": 750,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
-      "query": "llm cost comparison chart",
-      "score": 603,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
     {
-      "query": "llm cost vs performance chart",
+      "query": "llm cost comparison chart",
       "score": 602,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
@@ -366,12 +372,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "gemma api pricing"
-    },
-    {
-      "query": "mistral api pricing models",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "mistral api pricing"
     }
   ]
 }
