@@ -1,11 +1,11 @@
 {
   "site": "LLMCostComparison.com",
-  "updated_at_utc": "2026-12-02 03:10 UTC",
-  "updated_epoch": 1796181049,
+  "updated_at_utc": "2026-12-03 07:55 UTC",
+  "updated_epoch": 1796284511,
   "stale_warning": false,
   "summary": {
     "curated_offers": 228,
-    "total_models_scanned": 4580,
+    "total_models_scanned": 4586,
     "providers_tracked": 25,
     "inference_clouds_tracked": 12,
     "lowest_blended_per_1m_usd": 0.006
@@ -61,20 +61,20 @@
           "blended_per_1m_usd": 0.2625
         },
         {
-          "provider_name": "Groq",
-          "provider_url": "https://groq.com/pricing/",
-          "model_name": "gpt-oss-120b",
-          "input_per_1m_usd": 0.15,
-          "output_per_1m_usd": 0.6,
-          "blended_per_1m_usd": 0.2625
-        },
-        {
           "provider_name": "SambaNova",
           "provider_url": "https://sambanova.ai/fast-api",
           "model_name": "gpt-oss-120b",
           "input_per_1m_usd": 0.22,
           "output_per_1m_usd": 0.59,
           "blended_per_1m_usd": 0.3125
+        },
+        {
+          "provider_name": "Groq",
+          "provider_url": "https://groq.com/pricing/",
+          "model_name": "gpt-oss-120b",
+          "input_per_1m_usd": 0.33,
+          "output_per_1m_usd": 0.71,
+          "blended_per_1m_usd": 0.425
         },
         {
           "provider_name": "Cerebras",
@@ -136,20 +136,20 @@
           "blended_per_1m_usd": 0.2625
         },
         {
-          "provider_name": "Groq",
-          "provider_url": "https://groq.com/pricing/",
-          "model_name": "gpt-oss-120b",
-          "input_per_1m_usd": 0.15,
-          "output_per_1m_usd": 0.6,
-          "blended_per_1m_usd": 0.2625
-        },
-        {
           "provider_name": "SambaNova",
           "provider_url": "https://sambanova.ai/fast-api",
           "model_name": "gpt-oss-120b",
           "input_per_1m_usd": 0.22,
           "output_per_1m_usd": 0.59,
           "blended_per_1m_usd": 0.3125
+        },
+        {
+          "provider_name": "Groq",
+          "provider_url": "https://groq.com/pricing/",
+          "model_name": "gpt-oss-120b",
+          "input_per_1m_usd": 0.33,
+          "output_per_1m_usd": 0.71,
+          "blended_per_1m_usd": 0.425
         },
         {
           "provider_name": "Cerebras",
@@ -1106,23 +1106,6 @@
       "source": "litellm_direct"
     },
     {
-      "provider_id": "qwen",
-      "provider_name": "Qwen (Alibaba)",
-      "provider_url": "https://openrouter.ai/qwen",
-      "provider_category": "Model Lab",
-      "model_id": "qwen/qwen3.5-9b",
-      "model_name": "Qwen: Qwen3.5-9B",
-      "family": "Qwen",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.082,
-      "output_per_1m_usd": 0.12,
-      "blended_per_1m_usd": 0.0915,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "nebius",
       "provider_name": "Nebius AI",
       "provider_url": "https://nebius.com/prices",
@@ -1138,6 +1121,23 @@
       "output_per_1m_usd": 0.2,
       "blended_per_1m_usd": 0.095,
       "source": "litellm_direct"
+    },
+    {
+      "provider_id": "qwen",
+      "provider_name": "Qwen (Alibaba)",
+      "provider_url": "https://openrouter.ai/qwen",
+      "provider_category": "Model Lab",
+      "model_id": "qwen/qwen3.5-9b",
+      "model_name": "Qwen: Qwen3.5-9B",
+      "family": "Qwen",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 262144,
+      "context_label": "262K",
+      "input_per_1m_usd": 0.085,
+      "output_per_1m_usd": 0.125,
+      "blended_per_1m_usd": 0.095,
+      "source": "openrouter_live"
     },
     {
       "provider_id": "openai",
@@ -1463,6 +1463,23 @@
       "source": "litellm_direct"
     },
     {
+      "provider_id": "deepseek",
+      "provider_name": "DeepSeek",
+      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "provider_category": "Model Lab",
+      "model_id": "deepseek/deepseek-v4-flash",
+      "model_name": "DeepSeek: DeepSeek V4 Flash 0423",
+      "family": "DeepSeek",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.18,
+      "blended_per_1m_usd": 0.1125,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "deepinfra",
       "provider_name": "DeepInfra",
       "provider_url": "https://deepinfra.com/pricing",
@@ -1580,23 +1597,6 @@
       "output_per_1m_usd": 0.24,
       "blended_per_1m_usd": 0.12,
       "source": "litellm_direct"
-    },
-    {
-      "provider_id": "google",
-      "provider_name": "Google",
-      "provider_url": "https://ai.google.dev/pricing",
-      "provider_category": "Frontier Lab",
-      "model_id": "google/gemma-4-26b-a4b-it",
-      "model_name": "Google: Gemma 4 26B A4B ",
-      "family": "Gemma",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.0765,
-      "output_per_1m_usd": 0.255,
-      "blended_per_1m_usd": 0.1211,
-      "source": "openrouter_live"
     },
     {
       "provider_id": "qwen",
@@ -1718,23 +1718,6 @@
       "source": "litellm_direct"
     },
     {
-      "provider_id": "deepseek",
-      "provider_name": "DeepSeek",
-      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "provider_category": "Model Lab",
-      "model_id": "deepseek/deepseek-v4-flash",
-      "model_name": "DeepSeek: DeepSeek V4 Flash 0423",
-      "family": "DeepSeek",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 0.12,
-      "output_per_1m_usd": 0.17,
-      "blended_per_1m_usd": 0.1325,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "openai",
       "provider_name": "OpenAI",
       "provider_url": "https://openai.com/api/pricing/",
@@ -1767,6 +1750,23 @@
       "output_per_1m_usd": 0.2,
       "blended_per_1m_usd": 0.1392,
       "source": "litellm_direct"
+    },
+    {
+      "provider_id": "google",
+      "provider_name": "Google",
+      "provider_url": "https://ai.google.dev/pricing",
+      "provider_category": "Frontier Lab",
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "model_name": "Google: Gemma 4 26B A4B ",
+      "family": "Gemma",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 262144,
+      "context_label": "262K",
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.3,
+      "blended_per_1m_usd": 0.1425,
+      "source": "openrouter_live"
     },
     {
       "provider_id": "z-ai",
@@ -1936,6 +1936,23 @@
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 0.4,
       "blended_per_1m_usd": 0.1562,
+      "source": "openrouter_live"
+    },
+    {
+      "provider_id": "deepseek",
+      "provider_name": "DeepSeek",
+      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "provider_category": "Model Lab",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "model_name": "DeepSeek: DeepSeek V4.1 Flash",
+      "family": "DeepSeek",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.051,
+      "output_per_1m_usd": 0.48,
+      "blended_per_1m_usd": 0.1583,
       "source": "openrouter_live"
     },
     {
@@ -2160,23 +2177,6 @@
       "source": "litellm_direct"
     },
     {
-      "provider_id": "deepseek",
-      "provider_name": "DeepSeek",
-      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "provider_category": "Model Lab",
-      "model_id": "deepseek/deepseek-v4.1-flash",
-      "model_name": "DeepSeek: DeepSeek V4.1 Flash",
-      "family": "DeepSeek",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 0.051,
-      "output_per_1m_usd": 0.567,
-      "blended_per_1m_usd": 0.18,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "together_ai",
       "provider_name": "Together AI",
       "provider_url": "https://www.together.ai/pricing",
@@ -2192,6 +2192,23 @@
       "output_per_1m_usd": 0.18,
       "blended_per_1m_usd": 0.18,
       "source": "litellm_direct"
+    },
+    {
+      "provider_id": "z-ai",
+      "provider_name": "Z.ai (GLM)",
+      "provider_url": "https://openrouter.ai/z-ai",
+      "provider_category": "Model Lab",
+      "model_id": "z-ai/glm-5.3-flash:tee",
+      "model_name": "Z.ai: GLM 5.3 Flash (TEE)",
+      "family": "GLM",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.08,
+      "output_per_1m_usd": 0.5,
+      "blended_per_1m_usd": 0.185,
+      "source": "openrouter_live"
     },
     {
       "provider_id": "together_ai",
@@ -2687,23 +2704,6 @@
       "source": "openrouter_live"
     },
     {
-      "provider_id": "groq",
-      "provider_name": "Groq",
-      "provider_url": "https://groq.com/pricing/",
-      "provider_category": "Inference Cloud",
-      "model_id": "groq/openai/gpt-oss-120b",
-      "model_name": "gpt-oss-120b",
-      "family": "GPT-OSS",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 131072,
-      "context_label": "131K",
-      "input_per_1m_usd": 0.15,
-      "output_per_1m_usd": 0.6,
-      "blended_per_1m_usd": 0.2625,
-      "source": "litellm_direct"
-    },
-    {
       "provider_id": "together_ai",
       "provider_name": "Together AI",
       "provider_url": "https://www.together.ai/pricing",
@@ -2885,9 +2885,9 @@
       "license_type": "Open-Weight",
       "context_tokens": 1048576,
       "context_label": "1M",
-      "input_per_1m_usd": 0.0699,
+      "input_per_1m_usd": 0.0697,
       "output_per_1m_usd": 1.4,
-      "blended_per_1m_usd": 0.4024,
+      "blended_per_1m_usd": 0.4023,
       "source": "openrouter_live"
     },
     {
@@ -2908,23 +2908,6 @@
       "source": "litellm_direct"
     },
     {
-      "provider_id": "z-ai",
-      "provider_name": "Z.ai (GLM)",
-      "provider_url": "https://openrouter.ai/z-ai",
-      "provider_category": "Model Lab",
-      "model_id": "z-ai/glm-4.5-air",
-      "model_name": "Z.ai: GLM 4.5 Air",
-      "family": "GLM",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 131072,
-      "context_label": "131K",
-      "input_per_1m_usd": 0.2,
-      "output_per_1m_usd": 1.1,
-      "blended_per_1m_usd": 0.425,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "together_ai",
       "provider_name": "Together AI",
       "provider_url": "https://www.together.ai/pricing",
@@ -2938,6 +2921,23 @@
       "context_label": "131K",
       "input_per_1m_usd": 0.2,
       "output_per_1m_usd": 1.1,
+      "blended_per_1m_usd": 0.425,
+      "source": "litellm_direct"
+    },
+    {
+      "provider_id": "groq",
+      "provider_name": "Groq",
+      "provider_url": "https://groq.com/pricing/",
+      "provider_category": "Inference Cloud",
+      "model_id": "groq/openai/gpt-oss-120b",
+      "model_name": "gpt-oss-120b",
+      "family": "GPT-OSS",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 131072,
+      "context_label": "131K",
+      "input_per_1m_usd": 0.33,
+      "output_per_1m_usd": 0.71,
       "blended_per_1m_usd": 0.425,
       "source": "litellm_direct"
     },
@@ -3044,6 +3044,23 @@
       "source": "openrouter_live"
     },
     {
+      "provider_id": "meta",
+      "provider_name": "Meta AI",
+      "provider_url": "https://openrouter.ai/meta",
+      "provider_category": "Model Lab",
+      "model_id": "meta/muse-glimmer-30b",
+      "model_name": "Meta: Muse Glimmer 30B",
+      "family": "Other LLM",
+      "tier": "Frontier Reasoning",
+      "license_type": "Proprietary",
+      "context_tokens": 131072,
+      "context_label": "131K",
+      "input_per_1m_usd": 0.25,
+      "output_per_1m_usd": 1.1,
+      "blended_per_1m_usd": 0.4625,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "together_ai",
       "provider_name": "Together AI",
       "provider_url": "https://www.together.ai/pricing",
@@ -3112,23 +3129,6 @@
       "source": "openrouter_live"
     },
     {
-      "provider_id": "meta",
-      "provider_name": "Meta AI",
-      "provider_url": "https://openrouter.ai/meta",
-      "provider_category": "Model Lab",
-      "model_id": "meta/muse-glimmer-30b",
-      "model_name": "Meta: Muse Glimmer 30B",
-      "family": "Other LLM",
-      "tier": "Frontier Reasoning",
-      "license_type": "Proprietary",
-      "context_tokens": 131072,
-      "context_label": "131K",
-      "input_per_1m_usd": 0.3,
-      "output_per_1m_usd": 1.2,
-      "blended_per_1m_usd": 0.525,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "minimax",
       "provider_name": "MiniMax",
       "provider_url": "https://openrouter.ai/minimax",
@@ -3157,6 +3157,23 @@
       "license_type": "Open-Weight",
       "context_tokens": 65536,
       "context_label": "66K",
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "blended_per_1m_usd": 0.525,
+      "source": "openrouter_live"
+    },
+    {
+      "provider_id": "deepseek",
+      "provider_name": "DeepSeek",
+      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "provider_category": "Model Lab",
+      "model_id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "family": "DeepSeek",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.2,
       "blended_per_1m_usd": 0.525,
@@ -3469,23 +3486,6 @@
       "source": "openrouter_live"
     },
     {
-      "provider_id": "deepseek",
-      "provider_name": "DeepSeek",
-      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "provider_category": "Model Lab",
-      "model_id": "deepseek/deepseek-r1-0528",
-      "model_name": "DeepSeek: R1 0528",
-      "family": "DeepSeek",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 163840,
-      "context_label": "164K",
-      "input_per_1m_usd": 0.5,
-      "output_per_1m_usd": 2.18,
-      "blended_per_1m_usd": 0.92,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "sambanova",
       "provider_name": "SambaNova",
       "provider_url": "https://sambanova.ai/fast-api",
@@ -3518,6 +3518,23 @@
       "output_per_1m_usd": 1.2,
       "blended_per_1m_usd": 0.9375,
       "source": "litellm_direct"
+    },
+    {
+      "provider_id": "moonshotai",
+      "provider_name": "Moonshot (Kimi)",
+      "provider_url": "https://platform.moonshot.ai",
+      "provider_category": "Model Lab",
+      "model_id": "moonshotai/kimi-k2.5",
+      "model_name": "MoonshotAI: Kimi K2.5",
+      "family": "Kimi",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 262144,
+      "context_label": "262K",
+      "input_per_1m_usd": 0.5,
+      "output_per_1m_usd": 2.5,
+      "blended_per_1m_usd": 1.0,
+      "source": "openrouter_live"
     },
     {
       "provider_id": "baseten",
@@ -3639,23 +3656,6 @@
       "source": "openrouter_live"
     },
     {
-      "provider_id": "moonshotai",
-      "provider_name": "Moonshot (Kimi)",
-      "provider_url": "https://platform.moonshot.ai",
-      "provider_category": "Model Lab",
-      "model_id": "moonshotai/kimi-k2-0905",
-      "model_name": "MoonshotAI: Kimi K2 0905",
-      "family": "Kimi",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.6,
-      "output_per_1m_usd": 2.5,
-      "blended_per_1m_usd": 1.075,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "cerebras",
       "provider_name": "Cerebras",
       "provider_url": "https://cerebras.ai/inference",
@@ -3704,23 +3704,6 @@
       "input_per_1m_usd": 0.5,
       "output_per_1m_usd": 3.0,
       "blended_per_1m_usd": 1.125,
-      "source": "openrouter_live"
-    },
-    {
-      "provider_id": "moonshotai",
-      "provider_name": "Moonshot (Kimi)",
-      "provider_url": "https://platform.moonshot.ai",
-      "provider_category": "Model Lab",
-      "model_id": "moonshotai/kimi-k2.5",
-      "model_name": "MoonshotAI: Kimi K2.5",
-      "family": "Kimi",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.6,
-      "output_per_1m_usd": 3.0,
-      "blended_per_1m_usd": 1.2,
       "source": "openrouter_live"
     },
     {
@@ -3976,6 +3959,23 @@
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
       "blended_per_1m_usd": 4.0,
+      "source": "openrouter_live"
+    },
+    {
+      "provider_id": "moonshotai",
+      "provider_name": "Moonshot (Kimi)",
+      "provider_url": "https://platform.moonshot.ai",
+      "provider_category": "Model Lab",
+      "model_id": "moonshotai/kimi-k3",
+      "model_name": "MoonshotAI: Kimi K3",
+      "family": "Kimi",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.192,
+      "output_per_1m_usd": 16.0,
+      "blended_per_1m_usd": 4.144,
       "source": "openrouter_live"
     },
     {

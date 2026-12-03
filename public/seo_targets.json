@@ -183,7 +183,7 @@
       "seed": "llm cost"
     },
     {
-      "query": "token cost calculator",
+      "query": "token cost claude",
       "score": 1251,
       "source": "google_us_autocomplete",
       "seed": "token cost"
@@ -201,7 +201,7 @@
       "seed": "llm api pricing"
     },
     {
-      "query": "token cost claude",
+      "query": "token cost calculator",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "token cost"
@@ -360,10 +360,10 @@
   "queries_by_slug": {
     "__home__": [
       "llm cost comparison",
-      "token cost calculator",
+      "token cost claude",
       "llm cost per task",
       "llm api pricing comparison",
-      "token cost claude",
+      "token cost calculator",
       "cheapest llm api provider"
     ],
     "llama-api-pricing": [
@@ -396,10 +396,10 @@
     ],
     "cheapest-llm-api": [
       "llm cost comparison",
-      "token cost calculator",
+      "token cost claude",
       "llm cost per task",
       "llm api pricing comparison",
-      "token cost claude"
+      "token cost calculator"
     ],
     "gemini-vs-gpt-pricing": [
       "token cost chatgpt",

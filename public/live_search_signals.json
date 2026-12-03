@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-02 03:10 UTC",
+  "updated_at_utc": "2026-12-03 07:55 UTC",
   "iso_week": "2026-W49",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -16,7 +16,7 @@
     "weekly_cap": 1,
     "added_this_week": 1,
     "allowed_this_run": 0,
-    "days_since_last_promotion": 2
+    "days_since_last_promotion": 3
   },
   "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 20,
@@ -170,7 +170,7 @@
       "seed": "llm cost"
     },
     {
-      "query": "token cost calculator",
+      "query": "token cost claude",
       "score": 1251,
       "source": "google_us_autocomplete",
       "seed": "token cost"
@@ -188,7 +188,7 @@
       "seed": "llm api pricing"
     },
     {
-      "query": "token cost claude",
+      "query": "token cost calculator",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "token cost"
