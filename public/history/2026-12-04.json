@@ -1,9 +1,9 @@
 {
   "date_utc": "2026-12-04",
-  "updated_at_utc": "2026-12-04 08:04 UTC",
+  "updated_at_utc": "2026-12-04 21:01 UTC",
   "summary": {
     "curated_offers": 228,
-    "total_models_scanned": 4605,
+    "total_models_scanned": 4611,
     "providers_tracked": 25,
     "inference_clouds_tracked": 12,
     "lowest_blended_per_1m_usd": 0.006
