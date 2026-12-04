@@ -1,11 +1,11 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-04 02:26 UTC",
+  "updated_at_utc": "2026-12-04 08:04 UTC",
   "iso_week": "2026-W49",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
-  "total_signals_collected": 201,
+  "total_signals_collected": 202,
   "active_subpages_count": 9,
   "adaptive_gate": {
     "gate_state": "CAUTIOUS_1_PER_WEEK",
@@ -170,6 +170,12 @@
       "seed": "llm cost"
     },
     {
+      "query": "token cost claude",
+      "score": 1251,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
       "query": "llm cost per task",
       "score": 1250,
       "source": "google_us_autocomplete",
@@ -182,14 +188,20 @@
       "seed": "llm api pricing"
     },
     {
-      "query": "token cost claude",
+      "query": "token cost calculator",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
     {
-      "query": "token cost calculator",
-      "score": 1150,
+      "query": "cheapest llm api provider",
+      "score": 950,
+      "source": "google_us_autocomplete",
+      "seed": "cheapest llm api"
+    },
+    {
+      "query": "token cost ai",
+      "score": 850,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
@@ -201,30 +213,18 @@
     },
     {
       "query": "llm cost per token",
-      "score": 750,
-      "source": "google_us_autocomplete",
-      "seed": "llm cost"
-    },
-    {
-      "query": "cheapest llm api provider",
-      "score": 750,
-      "source": "google_us_autocomplete",
-      "seed": "cheapest llm api"
-    },
-    {
-      "query": "token cost ai",
-      "score": 750,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
-      "query": "llm cost comparison chart",
-      "score": 603,
+      "score": 751,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
     {
       "query": "llm cost vs performance chart",
+      "score": 750,
+      "source": "google_us_autocomplete",
+      "seed": "llm cost"
+    },
+    {
+      "query": "llm cost comparison chart",
       "score": 602,
       "source": "google_us_autocomplete",
       "seed": "llm cost"

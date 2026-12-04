@@ -1,11 +1,11 @@
 {
   "site": "LLMCostComparison.com",
-  "updated_at_utc": "2026-12-04 02:26 UTC",
-  "updated_epoch": 1796351211,
+  "updated_at_utc": "2026-12-04 08:04 UTC",
+  "updated_epoch": 1796371472,
   "stale_warning": false,
   "summary": {
     "curated_offers": 228,
-    "total_models_scanned": 4591,
+    "total_models_scanned": 4605,
     "providers_tracked": 25,
     "inference_clouds_tracked": 12,
     "lowest_blended_per_1m_usd": 0.006
@@ -1106,6 +1106,23 @@
       "source": "litellm_direct"
     },
     {
+      "provider_id": "qwen",
+      "provider_name": "Qwen (Alibaba)",
+      "provider_url": "https://openrouter.ai/qwen",
+      "provider_category": "Model Lab",
+      "model_id": "qwen/qwen3.5-9b",
+      "model_name": "Qwen: Qwen3.5-9B",
+      "family": "Qwen",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 262144,
+      "context_label": "262K",
+      "input_per_1m_usd": 0.083,
+      "output_per_1m_usd": 0.123,
+      "blended_per_1m_usd": 0.093,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "nebius",
       "provider_name": "Nebius AI",
       "provider_url": "https://nebius.com/prices",
@@ -1121,23 +1138,6 @@
       "output_per_1m_usd": 0.2,
       "blended_per_1m_usd": 0.095,
       "source": "litellm_direct"
-    },
-    {
-      "provider_id": "qwen",
-      "provider_name": "Qwen (Alibaba)",
-      "provider_url": "https://openrouter.ai/qwen",
-      "provider_category": "Model Lab",
-      "model_id": "qwen/qwen3.5-9b",
-      "model_name": "Qwen: Qwen3.5-9B",
-      "family": "Qwen",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.085,
-      "output_per_1m_usd": 0.125,
-      "blended_per_1m_usd": 0.095,
-      "source": "openrouter_live"
     },
     {
       "provider_id": "openai",
@@ -1599,23 +1599,6 @@
       "source": "litellm_direct"
     },
     {
-      "provider_id": "google",
-      "provider_name": "Google",
-      "provider_url": "https://ai.google.dev/pricing",
-      "provider_category": "Frontier Lab",
-      "model_id": "google/gemma-4-26b-a4b-it",
-      "model_name": "Google: Gemma 4 26B A4B ",
-      "family": "Gemma",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.0765,
-      "output_per_1m_usd": 0.255,
-      "blended_per_1m_usd": 0.1211,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "qwen",
       "provider_name": "Qwen (Alibaba)",
       "provider_url": "https://openrouter.ai/qwen",
@@ -1767,6 +1750,23 @@
       "output_per_1m_usd": 0.2,
       "blended_per_1m_usd": 0.1392,
       "source": "litellm_direct"
+    },
+    {
+      "provider_id": "google",
+      "provider_name": "Google",
+      "provider_url": "https://ai.google.dev/pricing",
+      "provider_category": "Frontier Lab",
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "model_name": "Google: Gemma 4 26B A4B ",
+      "family": "Gemma",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 262144,
+      "context_label": "262K",
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.3,
+      "blended_per_1m_usd": 0.1425,
+      "source": "openrouter_live"
     },
     {
       "provider_id": "z-ai",
