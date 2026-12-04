@@ -75,3 +75,8 @@ jobs:
           GSC_CLIENT_SECRET: ${{ secrets.GSC_CLIENT_SECRET }}
           GSC_REFRESH_TOKEN: ${{ secrets.GSC_REFRESH_TOKEN }}
         run: python3 scripts/gsc_autopilot.py --submit-sitemap --site-prop "sc-domain:llmcostcomparison.com" --sitemap-url "https://llmcostcomparison.com/sitemap.xml" || true
+      - name: Sync open benchmark dataset to Hugging Face Hub
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_USERNAME: ${{ secrets.HF_USERNAME }}
+        run: python3 scripts/sync_hf_dataset.py --push || true
