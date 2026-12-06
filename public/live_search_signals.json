@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-05 20:43 UTC",
+  "updated_at_utc": "2026-12-06 07:52 UTC",
   "iso_week": "2026-W49",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -10,13 +10,13 @@
   "adaptive_gate": {
     "gate_state": "CAUTIOUS_1_PER_WEEK",
     "sensor_mode": "baseline_pacer",
-    "indexed_count": 4,
+    "indexed_count": 5,
     "sitemap_urls_checked": 10,
-    "indexed_ratio": 0.4,
+    "indexed_ratio": 0.5,
     "weekly_cap": 1,
     "added_this_week": 1,
     "allowed_this_run": 0,
-    "days_since_last_promotion": 5
+    "days_since_last_promotion": 6
   },
   "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 20,
