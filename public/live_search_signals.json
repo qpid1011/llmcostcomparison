@@ -1,12 +1,12 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-06 20:44 UTC",
-  "iso_week": "2026-W49",
+  "updated_at_utc": "2026-12-07 08:39 UTC",
+  "iso_week": "2026-W50",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
   "total_signals_collected": 202,
-  "active_subpages_count": 9,
+  "active_subpages_count": 10,
   "adaptive_gate": {
     "gate_state": "CAUTIOUS_1_PER_WEEK",
     "sensor_mode": "baseline_pacer",
@@ -14,20 +14,23 @@
     "sitemap_urls_checked": 10,
     "indexed_ratio": 0.5,
     "weekly_cap": 1,
-    "added_this_week": 1,
-    "allowed_this_run": 0,
-    "days_since_last_promotion": 6
+    "added_this_week": 0,
+    "allowed_this_run": 1,
+    "days_since_last_promotion": 7
   },
-  "newly_promoted_this_run": [],
-  "candidate_pool_ready_count": 20,
-  "candidate_pool_ready": [
+  "newly_promoted_this_run": [
     {
       "slug": "deepseek-vs-openai-pricing",
-      "live_models": 23,
-      "top_query": "deepseek vs openai pricing comparison",
-      "top_score": 601,
-      "source": "google_us_autocomplete"
-    },
+      "iso_week": "2026-W50",
+      "promoted_at_utc": "2026-12-07 08:39 UTC",
+      "trigger_query": "deepseek vs openai pricing comparison",
+      "trigger_score": 601,
+      "trigger_source": "google_us_autocomplete",
+      "live_models_verified": 23
+    }
+  ],
+  "candidate_pool_ready_count": 19,
+  "candidate_pool_ready": [
     {
       "slug": "deepinfra-pricing",
       "live_models": 18,

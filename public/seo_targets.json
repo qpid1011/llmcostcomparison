@@ -144,6 +144,20 @@
         "hyperbolic"
       ],
       "quantization_note": "Wafer-scale/ASIC providers (SambaNova, Groq, Cerebras) optimize ultra-low time-to-first-token and high tokens/sec, while GPU clouds (Together, Fireworks, DeepInfra, Baseten) offer broad FP8/BF16 catalog coverage and LoRA hosting."
+    },
+    {
+      "slug": "deepseek-vs-openai-pricing",
+      "nav_label": "DeepSeek vs OpenAI",
+      "target_query": "DeepSeek R1/V3 vs OpenAI GPT API Pricing Comparison",
+      "title": "DeepSeek vs OpenAI API Pricing Comparison (2026 Live $/1M)",
+      "h1": "DeepSeek vs OpenAI GPT API Token Cost Comparison",
+      "lead": "Head-to-head $/1M input, reasoning output, and 3:1 blended token pricing benchmark comparing DeepSeek R1 & V3 against OpenAI GPT Frontier, Mini, and Nano tiers.",
+      "match_mode": "providers",
+      "quantization_note": "Compare direct DeepSeek API off-peak/cache rates and hidden chain-of-thought token volume against OpenAI prompt-caching, Batch API 50% discounts, and US enterprise Zero-Data-Retention (ZDR) compliance.",
+      "provider_ids": [
+        "deepseek",
+        "openai"
+      ]
     }
   ],
   "auto_promotions": [
@@ -173,6 +187,15 @@
       "trigger_score": 601,
       "trigger_source": "google_us_autocomplete",
       "live_models_verified": 111
+    },
+    {
+      "slug": "deepseek-vs-openai-pricing",
+      "iso_week": "2026-W50",
+      "promoted_at_utc": "2026-12-07 08:39 UTC",
+      "trigger_query": "deepseek vs openai pricing comparison",
+      "trigger_score": 601,
+      "trigger_source": "google_us_autocomplete",
+      "live_models_verified": 23
     }
   ],
   "observed_gsc_queries": [
@@ -428,6 +451,13 @@
       "together ai pricing models",
       "deepinfra api free",
       "novita ai api pricing"
+    ],
+    "deepseek-vs-openai-pricing": [
+      "embedding api pricing openai",
+      "deepseek vs openai pricing comparison",
+      "openai api pricing free",
+      "qwen api pricing vs deepseek",
+      "deepseek api pricing vs claude"
     ]
   }
 }
