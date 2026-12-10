@@ -225,7 +225,7 @@
     },
     {
       "query": "token cost calculator",
-      "score": 1200,
+      "score": 1150,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
@@ -243,7 +243,7 @@
     },
     {
       "query": "token cost ai",
-      "score": 850,
+      "score": 800,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },

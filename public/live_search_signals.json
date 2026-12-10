@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-10 03:23 UTC",
+  "updated_at_utc": "2026-12-10 23:12 UTC",
   "iso_week": "2026-W50",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -175,7 +175,7 @@
     },
     {
       "query": "token cost calculator",
-      "score": 1200,
+      "score": 1150,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
@@ -193,7 +193,7 @@
     },
     {
       "query": "token cost ai",
-      "score": 850,
+      "score": 800,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
