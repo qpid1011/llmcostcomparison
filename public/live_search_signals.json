@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-09 11:44 UTC",
+  "updated_at_utc": "2026-12-10 03:23 UTC",
   "iso_week": "2026-W50",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -16,7 +16,7 @@
     "weekly_cap": 1,
     "added_this_week": 1,
     "allowed_this_run": 0,
-    "days_since_last_promotion": 2
+    "days_since_last_promotion": 3
   },
   "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 18,
@@ -121,7 +121,7 @@
     },
     {
       "slug": "llama-vs-qwen-pricing",
-      "live_models": 67,
+      "live_models": 63,
       "top_query": "llama vs qwen api pricing",
       "top_score": 541,
       "source": "dual_arm_commercial_consensus"
