@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-10 23:12 UTC",
+  "updated_at_utc": "2026-12-11 15:27 UTC",
   "iso_week": "2026-W50",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -10,13 +10,13 @@
   "adaptive_gate": {
     "gate_state": "CAUTIOUS_1_PER_WEEK",
     "sensor_mode": "baseline_pacer",
-    "indexed_count": 5,
+    "indexed_count": 6,
     "sitemap_urls_checked": 11,
-    "indexed_ratio": 0.455,
+    "indexed_ratio": 0.545,
     "weekly_cap": 1,
     "added_this_week": 1,
     "allowed_this_run": 0,
-    "days_since_last_promotion": 3
+    "days_since_last_promotion": 4
   },
   "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 18,
@@ -121,7 +121,7 @@
     },
     {
       "slug": "llama-vs-qwen-pricing",
-      "live_models": 63,
+      "live_models": 62,
       "top_query": "llama vs qwen api pricing",
       "top_score": 541,
       "source": "dual_arm_commercial_consensus"
@@ -175,13 +175,13 @@
     },
     {
       "query": "token cost calculator",
-      "score": 1150,
+      "score": 1050,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
     {
       "query": "cheapest llm api provider",
-      "score": 950,
+      "score": 1000,
       "source": "google_us_autocomplete",
       "seed": "cheapest llm api"
     },
@@ -300,16 +300,16 @@
       "seed": "nebius ai pricing"
     },
     {
-      "query": "qwen api pricing vs deepseek",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "qwen api pricing"
-    },
-    {
       "query": "google api pricing gemini",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "google api pricing"
+    },
+    {
+      "query": "qwen api pricing vs deepseek",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "qwen api pricing"
     },
     {
       "query": "anthropic api pricing models",

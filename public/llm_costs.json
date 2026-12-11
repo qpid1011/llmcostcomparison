@@ -1,11 +1,11 @@
 {
   "site": "LLMCostComparison.com",
-  "updated_at_utc": "2026-12-10 23:12 UTC",
-  "updated_epoch": 1796944364,
+  "updated_at_utc": "2026-12-11 15:27 UTC",
+  "updated_epoch": 1797002859,
   "stale_warning": false,
   "summary": {
     "curated_offers": 228,
-    "total_models_scanned": 4696,
+    "total_models_scanned": 4693,
     "providers_tracked": 25,
     "inference_clouds_tracked": 12,
     "lowest_blended_per_1m_usd": 0.006
@@ -596,6 +596,23 @@
       "source": "litellm_direct"
     },
     {
+      "provider_id": "google",
+      "provider_name": "Google",
+      "provider_url": "https://ai.google.dev/pricing",
+      "provider_category": "Frontier Lab",
+      "model_id": "google/gemma-4-26b-a4b-it:tee",
+      "model_name": "Google: Gemma 4 26B A4B  (TEE)",
+      "family": "Gemma",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 262144,
+      "context_label": "262K",
+      "input_per_1m_usd": 0.032,
+      "output_per_1m_usd": 0.117,
+      "blended_per_1m_usd": 0.0533,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "qwen",
       "provider_name": "Qwen (Alibaba)",
       "provider_url": "https://openrouter.ai/qwen",
@@ -610,23 +627,6 @@
       "input_per_1m_usd": 0.024,
       "output_per_1m_usd": 0.144,
       "blended_per_1m_usd": 0.054,
-      "source": "openrouter_live"
-    },
-    {
-      "provider_id": "google",
-      "provider_name": "Google",
-      "provider_url": "https://ai.google.dev/pricing",
-      "provider_category": "Frontier Lab",
-      "model_id": "google/gemma-4-26b-a4b-it",
-      "model_name": "Google: Gemma 4 26B A4B ",
-      "family": "Gemma",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.0329,
-      "output_per_1m_usd": 0.1206,
-      "blended_per_1m_usd": 0.0548,
       "source": "openrouter_live"
     },
     {
@@ -951,23 +951,6 @@
       "output_per_1m_usd": 0.17,
       "blended_per_1m_usd": 0.0703,
       "source": "litellm_direct"
-    },
-    {
-      "provider_id": "google",
-      "provider_name": "Google",
-      "provider_url": "https://ai.google.dev/pricing",
-      "provider_category": "Frontier Lab",
-      "model_id": "google/gemma-4-26b-a4b-it:tee",
-      "model_name": "Google: Gemma 4 26B A4B  (TEE)",
-      "family": "Gemma",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.0433,
-      "output_per_1m_usd": 0.159,
-      "blended_per_1m_usd": 0.0722,
-      "source": "openrouter_live"
     },
     {
       "provider_id": "google",
@@ -1903,6 +1886,23 @@
       "output_per_1m_usd": 0.3,
       "blended_per_1m_usd": 0.1312,
       "source": "litellm_direct"
+    },
+    {
+      "provider_id": "google",
+      "provider_name": "Google",
+      "provider_url": "https://ai.google.dev/pricing",
+      "provider_category": "Frontier Lab",
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "model_name": "Google: Gemma 4 26B A4B ",
+      "family": "Gemma",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 262144,
+      "context_label": "262K",
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.27,
+      "blended_per_1m_usd": 0.135,
+      "source": "openrouter_live"
     },
     {
       "provider_id": "openai",
@@ -2925,6 +2925,23 @@
       "source": "openrouter_live"
     },
     {
+      "provider_id": "together_ai",
+      "provider_name": "Together AI",
+      "provider_url": "https://www.together.ai/pricing",
+      "provider_category": "Inference Cloud",
+      "model_id": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot",
+      "model_name": "DeepSeek-V4.1-Flash-1017-spot",
+      "family": "DeepSeek",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.2,
+      "output_per_1m_usd": 0.8,
+      "blended_per_1m_usd": 0.35,
+      "source": "litellm_direct"
+    },
+    {
       "provider_id": "mistralai",
       "provider_name": "Mistral AI",
       "provider_url": "https://mistral.ai/products/la-plateforme#pricing",
@@ -3120,23 +3137,6 @@
       "model_name": "Qwen3-Next-80B-A3B-Instruct",
       "family": "Qwen",
       "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.15,
-      "output_per_1m_usd": 1.5,
-      "blended_per_1m_usd": 0.4875,
-      "source": "litellm_direct"
-    },
-    {
-      "provider_id": "together_ai",
-      "provider_name": "Together AI",
-      "provider_url": "https://www.together.ai/pricing",
-      "provider_category": "Inference Cloud",
-      "model_id": "together_ai/Qwen/Qwen3-Next-80B-A3B-Thinking",
-      "model_name": "Qwen3-Next-80B-A3B-Thinking",
-      "family": "Qwen",
-      "tier": "Frontier Reasoning",
       "license_type": "Open-Weight",
       "context_tokens": 262144,
       "context_label": "262K",

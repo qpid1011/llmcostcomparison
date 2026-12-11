@@ -225,13 +225,13 @@
     },
     {
       "query": "token cost calculator",
-      "score": 1150,
+      "score": 1050,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
     {
       "query": "cheapest llm api provider",
-      "score": 950,
+      "score": 1000,
       "source": "google_us_autocomplete",
       "seed": "cheapest llm api"
     },
@@ -350,16 +350,16 @@
       "seed": "nebius ai pricing"
     },
     {
-      "query": "qwen api pricing vs deepseek",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "qwen api pricing"
-    },
-    {
       "query": "google api pricing gemini",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "google api pricing"
+    },
+    {
+      "query": "qwen api pricing vs deepseek",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "qwen api pricing"
     },
     {
       "query": "anthropic api pricing models",
