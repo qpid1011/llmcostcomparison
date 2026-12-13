@@ -1,11 +1,11 @@
 {
   "site": "LLMCostComparison.com",
-  "updated_at_utc": "2026-12-12 09:48 UTC",
-  "updated_epoch": 1797068907,
+  "updated_at_utc": "2026-12-13 04:43 UTC",
+  "updated_epoch": 1797137014,
   "stale_warning": false,
   "summary": {
     "curated_offers": 228,
-    "total_models_scanned": 4698,
+    "total_models_scanned": 4699,
     "providers_tracked": 25,
     "inference_clouds_tracked": 12,
     "lowest_blended_per_1m_usd": 0.006
@@ -834,6 +834,23 @@
       "source": "litellm_direct"
     },
     {
+      "provider_id": "qwen",
+      "provider_name": "Qwen (Alibaba)",
+      "provider_url": "https://openrouter.ai/qwen",
+      "provider_category": "Model Lab",
+      "model_id": "qwen/qwen4-35b-a3b:tee",
+      "model_name": "Qwen: Qwen4 35B A3B (TEE)",
+      "family": "Qwen",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.029,
+      "output_per_1m_usd": 0.175,
+      "blended_per_1m_usd": 0.0655,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "cohere",
       "provider_name": "Cohere",
       "provider_url": "https://cohere.com/pricing",
@@ -1477,23 +1494,6 @@
       "input_per_1m_usd": 0.0675,
       "output_per_1m_usd": 0.2025,
       "blended_per_1m_usd": 0.1013,
-      "source": "openrouter_live"
-    },
-    {
-      "provider_id": "qwen",
-      "provider_name": "Qwen (Alibaba)",
-      "provider_url": "https://openrouter.ai/qwen",
-      "provider_category": "Model Lab",
-      "model_id": "qwen/qwen4-35b-a3b:tee",
-      "model_name": "Qwen: Qwen4 35B A3B (TEE)",
-      "family": "Qwen",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 0.039,
-      "output_per_1m_usd": 0.29,
-      "blended_per_1m_usd": 0.1017,
       "source": "openrouter_live"
     },
     {
@@ -3860,6 +3860,23 @@
       "source": "openrouter_live"
     },
     {
+      "provider_id": "moonshotai",
+      "provider_name": "Moonshot (Kimi)",
+      "provider_url": "https://platform.moonshot.ai",
+      "provider_category": "Model Lab",
+      "model_id": "moonshotai/kimi-k3",
+      "model_name": "MoonshotAI: Kimi K3",
+      "family": "Kimi",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 1.5,
+      "output_per_1m_usd": 7.5,
+      "blended_per_1m_usd": 3.0,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "x-ai",
       "provider_name": "xAI",
       "provider_url": "https://docs.x.ai/docs/models",
@@ -3959,23 +3976,6 @@
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
       "blended_per_1m_usd": 4.0,
-      "source": "openrouter_live"
-    },
-    {
-      "provider_id": "moonshotai",
-      "provider_name": "Moonshot (Kimi)",
-      "provider_url": "https://platform.moonshot.ai",
-      "provider_category": "Model Lab",
-      "model_id": "moonshotai/kimi-k3",
-      "model_name": "MoonshotAI: Kimi K3",
-      "family": "Kimi",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 0.192,
-      "output_per_1m_usd": 15.9,
-      "blended_per_1m_usd": 4.119,
       "source": "openrouter_live"
     },
     {

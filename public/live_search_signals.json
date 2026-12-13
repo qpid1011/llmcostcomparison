@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-12 09:48 UTC",
+  "updated_at_utc": "2026-12-13 04:43 UTC",
   "iso_week": "2026-W50",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -16,7 +16,7 @@
     "weekly_cap": 1,
     "added_this_week": 1,
     "allowed_this_run": 0,
-    "days_since_last_promotion": 5
+    "days_since_last_promotion": 6
   },
   "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 18,
@@ -150,13 +150,13 @@
   ],
   "top_live_queries": [
     {
-      "query": "llm cost per task",
+      "query": "llm cost comparison",
       "score": 1251,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
     {
-      "query": "llm cost comparison",
+      "query": "llm cost per task",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
@@ -174,16 +174,16 @@
       "seed": "token cost"
     },
     {
+      "query": "token cost calculator",
+      "score": 1200,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
       "query": "cheapest llm api provider",
       "score": 1050,
       "source": "google_us_autocomplete",
       "seed": "cheapest llm api"
-    },
-    {
-      "query": "token cost calculator",
-      "score": 1050,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
     },
     {
       "query": "llm cost calculator",
@@ -193,7 +193,7 @@
     },
     {
       "query": "token cost ai",
-      "score": 800,
+      "score": 850,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
