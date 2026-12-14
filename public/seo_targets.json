@@ -158,6 +158,19 @@
         "deepseek",
         "openai"
       ]
+    },
+    {
+      "slug": "deepinfra-pricing",
+      "nav_label": "DeepInfra Pricing",
+      "target_query": "DeepInfra Serverless LLM API Cost Comparison",
+      "title": "DeepInfra Pricing \u2014 Low-Cost Open-Weight $/1M Token Index (2026)",
+      "h1": "DeepInfra Serverless LLM API Pricing",
+      "lead": "Compare live $/1M input, output, and 3:1 blended token rates across DeepInfra serverless Llama, DeepSeek, Qwen, Nemotron, and Gemma models.",
+      "match_mode": "providers",
+      "quantization_note": "DeepInfra prices open-weight GPU endpoints aggressively per 1M tokens with autoscaling concurrency. Check quantization format (FP8 vs BF16), tail latency under load, and Zero-Data-Retention (ZDR) guarantees.",
+      "provider_ids": [
+        "deepinfra"
+      ]
     }
   ],
   "auto_promotions": [
@@ -196,6 +209,15 @@
       "trigger_score": 601,
       "trigger_source": "google_us_autocomplete",
       "live_models_verified": 23
+    },
+    {
+      "slug": "deepinfra-pricing",
+      "iso_week": "2026-W51",
+      "promoted_at_utc": "2026-12-14 14:35 UTC",
+      "trigger_query": "deepinfra api free",
+      "trigger_score": 601,
+      "trigger_source": "google_us_autocomplete",
+      "live_models_verified": 18
     }
   ],
   "observed_gsc_queries": [
@@ -374,10 +396,10 @@
       "seed": "deepseek api pricing"
     },
     {
-      "query": "hyperbolic api free",
+      "query": "sambanova api free",
       "score": 601,
       "source": "google_us_autocomplete",
-      "seed": "hyperbolic api pricing"
+      "seed": "sambanova api pricing"
     }
   ],
   "queries_by_slug": {
@@ -458,6 +480,12 @@
       "openai api pricing free",
       "qwen api pricing vs deepseek",
       "deepseek api pricing vs claude"
+    ],
+    "deepinfra-pricing": [
+      "deepinfra api free",
+      "deepinfra api cost",
+      "deepinfra pricing",
+      "deepinfra api documentation"
     ]
   }
 }

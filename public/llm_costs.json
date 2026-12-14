@@ -1,11 +1,11 @@
 {
   "site": "LLMCostComparison.com",
-  "updated_at_utc": "2026-12-13 21:59 UTC",
-  "updated_epoch": 1797199148,
+  "updated_at_utc": "2026-12-14 14:35 UTC",
+  "updated_epoch": 1797258938,
   "stale_warning": false,
   "summary": {
     "curated_offers": 228,
-    "total_models_scanned": 4699,
+    "total_models_scanned": 4700,
     "providers_tracked": 25,
     "inference_clouds_tracked": 12,
     "lowest_blended_per_1m_usd": 0.006
@@ -1038,6 +1038,23 @@
       "source": "litellm_direct"
     },
     {
+      "provider_id": "deepseek",
+      "provider_name": "DeepSeek",
+      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "provider_category": "Model Lab",
+      "model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "family": "DeepSeek",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.026,
+      "output_per_1m_usd": 0.26,
+      "blended_per_1m_usd": 0.0845,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "deepinfra",
       "provider_name": "DeepInfra",
       "provider_url": "https://deepinfra.com/pricing",
@@ -1480,23 +1497,6 @@
       "source": "litellm_direct"
     },
     {
-      "provider_id": "google",
-      "provider_name": "Google",
-      "provider_url": "https://ai.google.dev/pricing",
-      "provider_category": "Frontier Lab",
-      "model_id": "google/gemma-4-26b-a4b-it",
-      "model_name": "Google: Gemma 4 26B A4B ",
-      "family": "Gemma",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.0675,
-      "output_per_1m_usd": 0.2025,
-      "blended_per_1m_usd": 0.1013,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "nvidia",
       "provider_name": "NVIDIA Nemotron",
       "provider_url": "https://build.nvidia.com",
@@ -1871,23 +1871,6 @@
       "source": "litellm_direct"
     },
     {
-      "provider_id": "minimax",
-      "provider_name": "MiniMax",
-      "provider_url": "https://openrouter.ai/minimax",
-      "provider_category": "Model Lab",
-      "model_id": "minimax/minimax-m3.1-flash",
-      "model_name": "MiniMax: MiniMax M3.1 Flash",
-      "family": "MiniMax",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 0.075,
-      "output_per_1m_usd": 0.3,
-      "blended_per_1m_usd": 0.1312,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "fireworks_ai",
       "provider_name": "Fireworks AI",
       "provider_url": "https://fireworks.ai/pricing",
@@ -1903,6 +1886,23 @@
       "output_per_1m_usd": 0.3,
       "blended_per_1m_usd": 0.1312,
       "source": "litellm_direct"
+    },
+    {
+      "provider_id": "google",
+      "provider_name": "Google",
+      "provider_url": "https://ai.google.dev/pricing",
+      "provider_category": "Frontier Lab",
+      "model_id": "google/gemma-4-26b-a4b-it",
+      "model_name": "Google: Gemma 4 26B A4B ",
+      "family": "Gemma",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 262144,
+      "context_label": "262K",
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.27,
+      "blended_per_1m_usd": 0.135,
+      "source": "openrouter_live"
     },
     {
       "provider_id": "openai",
@@ -2123,6 +2123,23 @@
       "input_per_1m_usd": 0.075,
       "output_per_1m_usd": 0.4,
       "blended_per_1m_usd": 0.1562,
+      "source": "openrouter_live"
+    },
+    {
+      "provider_id": "deepseek",
+      "provider_name": "DeepSeek",
+      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "provider_category": "Model Lab",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "model_name": "DeepSeek: DeepSeek V4.1 Flash",
+      "family": "DeepSeek",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.05,
+      "output_per_1m_usd": 0.48,
+      "blended_per_1m_usd": 0.1575,
       "source": "openrouter_live"
     },
     {
@@ -2534,23 +2551,6 @@
       "source": "openrouter_live"
     },
     {
-      "provider_id": "deepseek",
-      "provider_name": "DeepSeek",
-      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "provider_category": "Model Lab",
-      "model_id": "deepseek/deepseek-v4.1-flash",
-      "model_name": "DeepSeek: DeepSeek V4.1 Flash",
-      "family": "DeepSeek",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 0.14,
-      "output_per_1m_usd": 0.42,
-      "blended_per_1m_usd": 0.21,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "qwen",
       "provider_name": "Qwen (Alibaba)",
       "provider_url": "https://openrouter.ai/qwen",
@@ -2687,6 +2687,23 @@
       "source": "openrouter_live"
     },
     {
+      "provider_id": "deepseek",
+      "provider_name": "DeepSeek",
+      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "provider_category": "Model Lab",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "family": "DeepSeek",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "blended_per_1m_usd": 0.2625,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "openai",
       "provider_name": "OpenAI",
       "provider_url": "https://openai.com/api/pricing/",
@@ -2721,6 +2738,23 @@
       "source": "openrouter_live"
     },
     {
+      "provider_id": "minimax",
+      "provider_name": "MiniMax",
+      "provider_url": "https://openrouter.ai/minimax",
+      "provider_category": "Model Lab",
+      "model_id": "minimax/minimax-m3.1-flash",
+      "model_name": "MiniMax: MiniMax M3.1 Flash",
+      "family": "MiniMax",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "blended_per_1m_usd": 0.2625,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "mistralai",
       "provider_name": "Mistral AI",
       "provider_url": "https://mistral.ai/products/la-plateforme#pricing",
@@ -2732,23 +2766,6 @@
       "license_type": "Open-Weight",
       "context_tokens": 262144,
       "context_label": "262K",
-      "input_per_1m_usd": 0.15,
-      "output_per_1m_usd": 0.6,
-      "blended_per_1m_usd": 0.2625,
-      "source": "openrouter_live"
-    },
-    {
-      "provider_id": "deepseek",
-      "provider_name": "DeepSeek",
-      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "provider_category": "Model Lab",
-      "model_id": "deepseek/deepseek-v4.1-flash-1017",
-      "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "family": "DeepSeek",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.6,
       "blended_per_1m_usd": 0.2625,
@@ -3225,23 +3242,6 @@
       "license_type": "Open-Weight",
       "context_tokens": 65536,
       "context_label": "66K",
-      "input_per_1m_usd": 0.3,
-      "output_per_1m_usd": 1.2,
-      "blended_per_1m_usd": 0.525,
-      "source": "openrouter_live"
-    },
-    {
-      "provider_id": "deepseek",
-      "provider_name": "DeepSeek",
-      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "provider_category": "Model Lab",
-      "model_id": "deepseek/deepseek-v4.1-flash-1017:tee",
-      "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
-      "family": "DeepSeek",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
       "input_per_1m_usd": 0.3,
       "output_per_1m_usd": 1.2,
       "blended_per_1m_usd": 0.525,
@@ -3854,9 +3854,9 @@
       "license_type": "Open-Weight",
       "context_tokens": 1048576,
       "context_label": "1M",
-      "input_per_1m_usd": 0.253,
+      "input_per_1m_usd": 0.21,
       "output_per_1m_usd": 8.1,
-      "blended_per_1m_usd": 2.2147,
+      "blended_per_1m_usd": 2.1825,
       "source": "openrouter_live"
     },
     {
