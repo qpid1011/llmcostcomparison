@@ -1,11 +1,11 @@
 {
   "site": "LLMCostComparison.com",
-  "updated_at_utc": "2026-12-14 14:35 UTC",
-  "updated_epoch": 1797258938,
+  "updated_at_utc": "2026-12-15 14:13 UTC",
+  "updated_epoch": 1797344001,
   "stale_warning": false,
   "summary": {
     "curated_offers": 228,
-    "total_models_scanned": 4700,
+    "total_models_scanned": 4699,
     "providers_tracked": 25,
     "inference_clouds_tracked": 12,
     "lowest_blended_per_1m_usd": 0.006
@@ -511,23 +511,6 @@
       "source": "litellm_direct"
     },
     {
-      "provider_id": "nvidia",
-      "provider_name": "NVIDIA Nemotron",
-      "provider_url": "https://build.nvidia.com",
-      "provider_category": "Model Lab",
-      "model_id": "nvidia/nemotron-3.5-lightning",
-      "model_name": "NVIDIA: Nemotron 3.5 Lightning",
-      "family": "Nemotron",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 0.02,
-      "output_per_1m_usd": 0.09,
-      "blended_per_1m_usd": 0.0375,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "deepinfra",
       "provider_name": "DeepInfra",
       "provider_url": "https://deepinfra.com/pricing",
@@ -764,6 +747,23 @@
       "output_per_1m_usd": 0.125,
       "blended_per_1m_usd": 0.0594,
       "source": "litellm_direct"
+    },
+    {
+      "provider_id": "nvidia",
+      "provider_name": "NVIDIA Nemotron",
+      "provider_url": "https://build.nvidia.com",
+      "provider_category": "Model Lab",
+      "model_id": "nvidia/nemotron-3.5-lightning",
+      "model_name": "NVIDIA: Nemotron 3.5 Lightning",
+      "family": "Nemotron",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.03,
+      "output_per_1m_usd": 0.15,
+      "blended_per_1m_usd": 0.06,
+      "source": "openrouter_live"
     },
     {
       "provider_id": "cohere",
@@ -1038,20 +1038,20 @@
       "source": "litellm_direct"
     },
     {
-      "provider_id": "deepseek",
-      "provider_name": "DeepSeek",
-      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "provider_id": "z-ai",
+      "provider_name": "Z.ai (GLM)",
+      "provider_url": "https://openrouter.ai/z-ai",
       "provider_category": "Model Lab",
-      "model_id": "deepseek/deepseek-v4.1-flash-1017",
-      "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "family": "DeepSeek",
+      "model_id": "z-ai/glm-5.3-flash",
+      "model_name": "Z.ai: GLM 5.3 Flash",
+      "family": "GLM",
       "tier": "Fast 70B-8B",
       "license_type": "Open-Weight",
       "context_tokens": 1048576,
       "context_label": "1M",
-      "input_per_1m_usd": 0.026,
-      "output_per_1m_usd": 0.26,
-      "blended_per_1m_usd": 0.0845,
+      "input_per_1m_usd": 0.042,
+      "output_per_1m_usd": 0.184,
+      "blended_per_1m_usd": 0.0775,
       "source": "openrouter_live"
     },
     {
@@ -1684,23 +1684,6 @@
       "source": "openrouter_live"
     },
     {
-      "provider_id": "z-ai",
-      "provider_name": "Z.ai (GLM)",
-      "provider_url": "https://openrouter.ai/z-ai",
-      "provider_category": "Model Lab",
-      "model_id": "z-ai/glm-5.3-flash",
-      "model_name": "Z.ai: GLM 5.3 Flash",
-      "family": "GLM",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 0.074,
-      "output_per_1m_usd": 0.24,
-      "blended_per_1m_usd": 0.1155,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "fireworks_ai",
       "provider_name": "Fireworks AI",
       "provider_url": "https://fireworks.ai/pricing",
@@ -2107,6 +2090,23 @@
       "output_per_1m_usd": 0.15,
       "blended_per_1m_usd": 0.15,
       "source": "litellm_direct"
+    },
+    {
+      "provider_id": "deepseek",
+      "provider_name": "DeepSeek",
+      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "provider_category": "Model Lab",
+      "model_id": "deepseek/deepseek-v4.1-flash-1017",
+      "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "family": "DeepSeek",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.036,
+      "output_per_1m_usd": 0.5,
+      "blended_per_1m_usd": 0.152,
+      "source": "openrouter_live"
     },
     {
       "provider_id": "nvidia",
@@ -3860,23 +3860,6 @@
       "source": "openrouter_live"
     },
     {
-      "provider_id": "moonshotai",
-      "provider_name": "Moonshot (Kimi)",
-      "provider_url": "https://platform.moonshot.ai",
-      "provider_category": "Model Lab",
-      "model_id": "moonshotai/kimi-k3",
-      "model_name": "MoonshotAI: Kimi K3",
-      "family": "Kimi",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 1.5,
-      "output_per_1m_usd": 7.5,
-      "blended_per_1m_usd": 3.0,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "x-ai",
       "provider_name": "xAI",
       "provider_url": "https://docs.x.ai/docs/models",
@@ -3976,6 +3959,23 @@
       "input_per_1m_usd": 2.0,
       "output_per_1m_usd": 10.0,
       "blended_per_1m_usd": 4.0,
+      "source": "openrouter_live"
+    },
+    {
+      "provider_id": "moonshotai",
+      "provider_name": "Moonshot (Kimi)",
+      "provider_url": "https://platform.moonshot.ai",
+      "provider_category": "Model Lab",
+      "model_id": "moonshotai/kimi-k3",
+      "model_name": "MoonshotAI: Kimi K3",
+      "family": "Kimi",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.192,
+      "output_per_1m_usd": 15.9,
+      "blended_per_1m_usd": 4.119,
       "source": "openrouter_live"
     },
     {

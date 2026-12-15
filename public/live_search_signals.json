@@ -1,34 +1,24 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-14 14:35 UTC",
+  "updated_at_utc": "2026-12-15 14:13 UTC",
   "iso_week": "2026-W51",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
-  "total_signals_collected": 198,
+  "total_signals_collected": 202,
   "active_subpages_count": 11,
   "adaptive_gate": {
     "gate_state": "CAUTIOUS_1_PER_WEEK",
     "sensor_mode": "baseline_pacer",
     "indexed_count": 6,
-    "sitemap_urls_checked": 11,
-    "indexed_ratio": 0.545,
+    "sitemap_urls_checked": 12,
+    "indexed_ratio": 0.5,
     "weekly_cap": 1,
-    "added_this_week": 0,
-    "allowed_this_run": 1,
-    "days_since_last_promotion": 7
+    "added_this_week": 1,
+    "allowed_this_run": 0,
+    "days_since_last_promotion": 1
   },
-  "newly_promoted_this_run": [
-    {
-      "slug": "deepinfra-pricing",
-      "iso_week": "2026-W51",
-      "promoted_at_utc": "2026-12-14 14:35 UTC",
-      "trigger_query": "deepinfra api free",
-      "trigger_score": 601,
-      "trigger_source": "google_us_autocomplete",
-      "live_models_verified": 18
-    }
-  ],
+  "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 17,
   "candidate_pool_ready": [
     {
@@ -153,13 +143,19 @@
   ],
   "top_live_queries": [
     {
-      "query": "llm cost comparison",
+      "query": "llm cost per task",
       "score": 1251,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
     {
-      "query": "llm cost per task",
+      "query": "token cost for ai",
+      "score": 1251,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
+      "query": "llm cost comparison",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
@@ -177,28 +173,22 @@
       "seed": "token cost"
     },
     {
-      "query": "token cost calculator",
-      "score": 1200,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
       "query": "cheapest llm api provider",
       "score": 1050,
       "source": "google_us_autocomplete",
       "seed": "cheapest llm api"
     },
     {
+      "query": "token cost calculator",
+      "score": 1050,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
       "query": "llm cost calculator",
       "score": 950,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
-    },
-    {
-      "query": "token cost ai",
-      "score": 850,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
     },
     {
       "query": "llm cost per token",
@@ -327,6 +317,12 @@
       "seed": "deepseek api pricing"
     },
     {
+      "query": "hyperbolic api free",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "hyperbolic api pricing"
+    },
+    {
       "query": "sambanova api free",
       "score": 601,
       "source": "google_us_autocomplete",
@@ -355,12 +351,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "glm api pricing"
-    },
-    {
-      "query": "mistral api pricing models",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "mistral api pricing"
     }
   ]
 }
