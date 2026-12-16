@@ -171,6 +171,19 @@
       "provider_ids": [
         "deepinfra"
       ]
+    },
+    {
+      "slug": "together-ai-pricing",
+      "nav_label": "Together AI Pricing",
+      "target_query": "Together AI Serverless LLM API Pricing",
+      "title": "Together AI API Pricing \u2014 Open-Weight $/1M Token Cost Index (2026)",
+      "h1": "Together AI Serverless LLM API Pricing",
+      "lead": "Live $/1M input, output, and 3:1 blended token pricing across Together AI serverless Llama, DeepSeek, Qwen, Mistral, and Gemma endpoints.",
+      "match_mode": "providers",
+      "quantization_note": "Together AI offers Turbo (FP8) and Reference (BF16/FP16) serverless tiers plus dedicated GPU endpoints. Compare numerical precision, throughput SLAs, LoRA support, and Zero-Data-Retention (ZDR) compliance.",
+      "provider_ids": [
+        "together_ai"
+      ]
     }
   ],
   "auto_promotions": [
@@ -218,6 +231,15 @@
       "trigger_score": 601,
       "trigger_source": "google_us_autocomplete",
       "live_models_verified": 18
+    },
+    {
+      "slug": "together-ai-pricing",
+      "iso_week": "2026-W51",
+      "promoted_at_utc": "2026-12-16 08:43 UTC",
+      "trigger_query": "together ai pricing models",
+      "trigger_score": 601,
+      "trigger_source": "google_us_autocomplete",
+      "live_models_verified": 17
     }
   ],
   "observed_gsc_queries": [
@@ -226,12 +248,6 @@
       "score": 1251,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
-    },
-    {
-      "query": "token cost for ai",
-      "score": 1251,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
     },
     {
       "query": "llm cost comparison",
@@ -268,6 +284,12 @@
       "score": 950,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
+    },
+    {
+      "query": "token cost ai",
+      "score": 800,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
     },
     {
       "query": "llm cost per token",
@@ -405,11 +427,11 @@
   "queries_by_slug": {
     "__home__": [
       "llm cost per task",
-      "token cost for ai",
       "llm cost comparison",
       "llm api pricing comparison",
       "token cost claude",
-      "cheapest llm api provider"
+      "cheapest llm api provider",
+      "token cost calculator"
     ],
     "llama-api-pricing": [
       "llama api free",
@@ -441,10 +463,10 @@
     ],
     "cheapest-llm-api": [
       "llm cost per task",
-      "token cost for ai",
       "llm cost comparison",
       "llm api pricing comparison",
-      "token cost claude"
+      "token cost claude",
+      "cheapest llm api provider"
     ],
     "gemini-vs-gpt-pricing": [
       "token cost chatgpt",
@@ -486,6 +508,13 @@
       "deepinfra api cost",
       "deepinfra pricing",
       "deepinfra api documentation"
+    ],
+    "together-ai-pricing": [
+      "together ai pricing models",
+      "together ai pricing calculator",
+      "together ai pricing reddit",
+      "together ai pricing api",
+      "together ai price per share"
     ]
   }
 }
