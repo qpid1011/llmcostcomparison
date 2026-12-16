@@ -1,34 +1,24 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-16 08:43 UTC",
+  "updated_at_utc": "2026-12-16 21:16 UTC",
   "iso_week": "2026-W51",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
   "total_signals_collected": 202,
   "active_subpages_count": 12,
   "adaptive_gate": {
-    "gate_state": "GREEN_EXPAND",
+    "gate_state": "CAUTIOUS_1_PER_WEEK",
     "sensor_mode": "baseline_pacer",
     "indexed_count": 7,
-    "sitemap_urls_checked": 12,
-    "indexed_ratio": 0.583,
-    "weekly_cap": 2,
-    "added_this_week": 1,
-    "allowed_this_run": 1,
-    "days_since_last_promotion": 2
+    "sitemap_urls_checked": 13,
+    "indexed_ratio": 0.538,
+    "weekly_cap": 1,
+    "added_this_week": 2,
+    "allowed_this_run": 0,
+    "days_since_last_promotion": 0
   },
-  "newly_promoted_this_run": [
-    {
-      "slug": "together-ai-pricing",
-      "iso_week": "2026-W51",
-      "promoted_at_utc": "2026-12-16 08:43 UTC",
-      "trigger_query": "together ai pricing models",
-      "trigger_score": 601,
-      "trigger_source": "google_us_autocomplete",
-      "live_models_verified": 17
-    }
-  ],
+  "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 16,
   "candidate_pool_ready": [
     {
@@ -117,7 +107,7 @@
     },
     {
       "slug": "llama-vs-qwen-pricing",
-      "live_models": 62,
+      "live_models": 61,
       "top_query": "llama vs qwen api pricing",
       "top_score": 541,
       "source": "dual_arm_commercial_consensus"
@@ -146,13 +136,13 @@
   ],
   "top_live_queries": [
     {
-      "query": "llm cost per task",
+      "query": "llm cost comparison",
       "score": 1251,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
     {
-      "query": "llm cost comparison",
+      "query": "llm cost per task",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
@@ -170,16 +160,16 @@
       "seed": "token cost"
     },
     {
+      "query": "token cost calculator",
+      "score": 1200,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
       "query": "cheapest llm api provider",
       "score": 1050,
       "source": "google_us_autocomplete",
       "seed": "cheapest llm api"
-    },
-    {
-      "query": "token cost calculator",
-      "score": 1050,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
     },
     {
       "query": "llm cost calculator",
@@ -189,7 +179,7 @@
     },
     {
       "query": "token cost ai",
-      "score": 800,
+      "score": 850,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
