@@ -268,16 +268,16 @@
       "seed": "token cost"
     },
     {
-      "query": "cheapest llm api provider",
-      "score": 1050,
-      "source": "google_us_autocomplete",
-      "seed": "cheapest llm api"
-    },
-    {
       "query": "token cost calculator",
-      "score": 1050,
+      "score": 1200,
       "source": "google_us_autocomplete",
       "seed": "token cost"
+    },
+    {
+      "query": "cheapest llm api provider",
+      "score": 1100,
+      "source": "google_us_autocomplete",
+      "seed": "cheapest llm api"
     },
     {
       "query": "llm cost calculator",
@@ -287,13 +287,13 @@
     },
     {
       "query": "token cost ai",
-      "score": 800,
+      "score": 850,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
     {
       "query": "llm cost per token",
-      "score": 701,
+      "score": 750,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
@@ -305,6 +305,12 @@
     },
     {
       "query": "llm cost comparison chart",
+      "score": 602,
+      "source": "google_us_autocomplete",
+      "seed": "llm cost"
+    },
+    {
+      "query": "llm cost per task benchmark",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
@@ -388,16 +394,16 @@
       "seed": "nebius ai pricing"
     },
     {
-      "query": "google api pricing gemini",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "google api pricing"
-    },
-    {
       "query": "qwen api pricing vs deepseek",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "qwen api pricing"
+    },
+    {
+      "query": "google api pricing gemini",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "google api pricing"
     },
     {
       "query": "anthropic api pricing models",
@@ -416,12 +422,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "deepseek api pricing"
-    },
-    {
-      "query": "hyperbolic api free",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "hyperbolic api pricing"
     }
   ],
   "queries_by_slug": {
@@ -430,8 +430,8 @@
       "llm cost per task",
       "llm api pricing comparison",
       "token cost claude",
-      "cheapest llm api provider",
-      "token cost calculator"
+      "token cost calculator",
+      "cheapest llm api provider"
     ],
     "llama-api-pricing": [
       "llama api free",
@@ -445,14 +445,14 @@
       "qwen api pricing vs deepseek",
       "deepseek api pricing vs claude",
       "glm api pricing vs deepseek",
-      "deepseek vs openai cost comparison"
+      "deepseek vs openai cost"
     ],
     "openai-vs-anthropic-pricing": [
       "embedding api pricing openai",
       "deepseek vs openai pricing comparison",
       "openai api pricing free",
       "anthropic api pricing models",
-      "deepseek vs openai cost comparison"
+      "deepseek vs openai cost"
     ],
     "qwen-api-pricing": [
       "qwen api pricing vs deepseek",
@@ -466,7 +466,7 @@
       "llm cost per task",
       "llm api pricing comparison",
       "token cost claude",
-      "cheapest llm api provider"
+      "token cost calculator"
     ],
     "gemini-vs-gpt-pricing": [
       "token cost chatgpt",
@@ -487,7 +487,7 @@
       "claude vs gemini pricing api",
       "anthropic api pricing models",
       "deepseek api pricing vs claude",
-      "token cost calculator claude"
+      "claude vs gemini cost"
     ],
     "inference-cloud-pricing": [
       "cloud inference cost",

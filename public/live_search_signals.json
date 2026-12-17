@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-17 06:13 UTC",
+  "updated_at_utc": "2026-12-17 13:32 UTC",
   "iso_week": "2026-W51",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -160,16 +160,16 @@
       "seed": "token cost"
     },
     {
-      "query": "cheapest llm api provider",
-      "score": 1050,
-      "source": "google_us_autocomplete",
-      "seed": "cheapest llm api"
-    },
-    {
       "query": "token cost calculator",
-      "score": 1050,
+      "score": 1200,
       "source": "google_us_autocomplete",
       "seed": "token cost"
+    },
+    {
+      "query": "cheapest llm api provider",
+      "score": 1100,
+      "source": "google_us_autocomplete",
+      "seed": "cheapest llm api"
     },
     {
       "query": "llm cost calculator",
@@ -179,13 +179,13 @@
     },
     {
       "query": "token cost ai",
-      "score": 800,
+      "score": 850,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
     {
       "query": "llm cost per token",
-      "score": 701,
+      "score": 750,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
@@ -197,6 +197,12 @@
     },
     {
       "query": "llm cost comparison chart",
+      "score": 602,
+      "source": "google_us_autocomplete",
+      "seed": "llm cost"
+    },
+    {
+      "query": "llm cost per task benchmark",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
@@ -280,16 +286,16 @@
       "seed": "nebius ai pricing"
     },
     {
-      "query": "google api pricing gemini",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "google api pricing"
-    },
-    {
       "query": "qwen api pricing vs deepseek",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "qwen api pricing"
+    },
+    {
+      "query": "google api pricing gemini",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "google api pricing"
     },
     {
       "query": "anthropic api pricing models",
@@ -338,12 +344,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "gemma api pricing"
-    },
-    {
-      "query": "mistral api pricing models",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "mistral api pricing"
     }
   ]
 }
