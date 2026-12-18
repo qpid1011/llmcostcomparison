@@ -394,16 +394,16 @@
       "seed": "nebius ai pricing"
     },
     {
-      "query": "qwen api pricing vs deepseek",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "qwen api pricing"
-    },
-    {
       "query": "google api pricing gemini",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "google api pricing"
+    },
+    {
+      "query": "qwen api pricing vs deepseek",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "qwen api pricing"
     },
     {
       "query": "anthropic api pricing models",

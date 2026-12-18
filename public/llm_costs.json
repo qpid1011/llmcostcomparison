@@ -1,11 +1,11 @@
 {
   "site": "LLMCostComparison.com",
-  "updated_at_utc": "2026-12-18 05:40 UTC",
-  "updated_epoch": 1797572415,
+  "updated_at_utc": "2026-12-18 13:05 UTC",
+  "updated_epoch": 1797599133,
   "stale_warning": false,
   "summary": {
     "curated_offers": 228,
-    "total_models_scanned": 4769,
+    "total_models_scanned": 4770,
     "providers_tracked": 25,
     "inference_clouds_tracked": 12,
     "lowest_blended_per_1m_usd": 0.006
@@ -545,23 +545,6 @@
       "source": "litellm_direct"
     },
     {
-      "provider_id": "qwen",
-      "provider_name": "Qwen (Alibaba)",
-      "provider_url": "https://openrouter.ai/qwen",
-      "provider_category": "Model Lab",
-      "model_id": "qwen/qwen4-35b-a3b",
-      "model_name": "Qwen: Qwen4 35B A3B",
-      "family": "Qwen",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 0.02,
-      "output_per_1m_usd": 0.15,
-      "blended_per_1m_usd": 0.0525,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "novita",
       "provider_name": "Novita AI",
       "provider_url": "https://novita.ai/pricing",
@@ -1055,6 +1038,40 @@
       "source": "litellm_direct"
     },
     {
+      "provider_id": "z-ai",
+      "provider_name": "Z.ai (GLM)",
+      "provider_url": "https://openrouter.ai/z-ai",
+      "provider_category": "Model Lab",
+      "model_id": "z-ai/glm-5.3-flash",
+      "model_name": "Z.ai: GLM 5.3 Flash",
+      "family": "GLM",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.042,
+      "output_per_1m_usd": 0.184,
+      "blended_per_1m_usd": 0.0775,
+      "source": "openrouter_live"
+    },
+    {
+      "provider_id": "qwen",
+      "provider_name": "Qwen (Alibaba)",
+      "provider_url": "https://openrouter.ai/qwen",
+      "provider_category": "Model Lab",
+      "model_id": "qwen/qwen3.5-9b",
+      "model_name": "Qwen: Qwen3.5-9B",
+      "family": "Qwen",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 262144,
+      "context_label": "262K",
+      "input_per_1m_usd": 0.072,
+      "output_per_1m_usd": 0.107,
+      "blended_per_1m_usd": 0.0807,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "qwen",
       "provider_name": "Qwen (Alibaba)",
       "provider_url": "https://openrouter.ai/qwen",
@@ -1274,23 +1291,6 @@
       "output_per_1m_usd": 0.2,
       "blended_per_1m_usd": 0.095,
       "source": "litellm_direct"
-    },
-    {
-      "provider_id": "qwen",
-      "provider_name": "Qwen (Alibaba)",
-      "provider_url": "https://openrouter.ai/qwen",
-      "provider_category": "Model Lab",
-      "model_id": "qwen/qwen3.5-9b",
-      "model_name": "Qwen: Qwen3.5-9B",
-      "family": "Qwen",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.085,
-      "output_per_1m_usd": 0.125,
-      "blended_per_1m_usd": 0.095,
-      "source": "openrouter_live"
     },
     {
       "provider_id": "openai",
@@ -1701,23 +1701,6 @@
       "source": "openrouter_live"
     },
     {
-      "provider_id": "z-ai",
-      "provider_name": "Z.ai (GLM)",
-      "provider_url": "https://openrouter.ai/z-ai",
-      "provider_category": "Model Lab",
-      "model_id": "z-ai/glm-5.3-flash",
-      "model_name": "Z.ai: GLM 5.3 Flash",
-      "family": "GLM",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 0.074,
-      "output_per_1m_usd": 0.24,
-      "blended_per_1m_usd": 0.1155,
-      "source": "openrouter_live"
-    },
-    {
       "provider_id": "fireworks_ai",
       "provider_name": "Fireworks AI",
       "provider_url": "https://fireworks.ai/pricing",
@@ -1905,6 +1888,23 @@
       "source": "litellm_direct"
     },
     {
+      "provider_id": "qwen",
+      "provider_name": "Qwen (Alibaba)",
+      "provider_url": "https://openrouter.ai/qwen",
+      "provider_category": "Model Lab",
+      "model_id": "qwen/qwen4-35b-a3b",
+      "model_name": "Qwen: Qwen4 35B A3B",
+      "family": "Qwen",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.06,
+      "output_per_1m_usd": 0.36,
+      "blended_per_1m_usd": 0.135,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "openai",
       "provider_name": "OpenAI",
       "provider_url": "https://openai.com/api/pricing/",
@@ -1953,23 +1953,6 @@
       "input_per_1m_usd": 0.07,
       "output_per_1m_usd": 0.35,
       "blended_per_1m_usd": 0.14,
-      "source": "openrouter_live"
-    },
-    {
-      "provider_id": "deepseek",
-      "provider_name": "DeepSeek",
-      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "provider_category": "Model Lab",
-      "model_id": "deepseek/deepseek-v4.1-flash-1214",
-      "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "family": "DeepSeek",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 0.034,
-      "output_per_1m_usd": 0.46,
-      "blended_per_1m_usd": 0.1405,
       "source": "openrouter_live"
     },
     {
@@ -2192,6 +2175,23 @@
       "output_per_1m_usd": 0.26,
       "blended_per_1m_usd": 0.1625,
       "source": "litellm_direct"
+    },
+    {
+      "provider_id": "deepseek",
+      "provider_name": "DeepSeek",
+      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "provider_category": "Model Lab",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "family": "DeepSeek",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.034,
+      "output_per_1m_usd": 0.55,
+      "blended_per_1m_usd": 0.163,
+      "source": "openrouter_live"
     },
     {
       "provider_id": "hyperbolic",
