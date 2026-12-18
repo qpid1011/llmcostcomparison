@@ -1,11 +1,11 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-18 13:05 UTC",
+  "updated_at_utc": "2026-12-18 22:13 UTC",
   "iso_week": "2026-W51",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
-  "total_signals_collected": 202,
+  "total_signals_collected": 195,
   "active_subpages_count": 12,
   "adaptive_gate": {
     "gate_state": "CAUTIOUS_1_PER_WEEK",
@@ -32,13 +32,6 @@
       "slug": "embedding-api-pricing",
       "live_models": 17,
       "top_query": "embedding api pricing openai",
-      "top_score": 601,
-      "source": "google_us_autocomplete"
-    },
-    {
-      "slug": "gemma-api-pricing",
-      "live_models": 16,
-      "top_query": "gemma api free",
       "top_score": 601,
       "source": "google_us_autocomplete"
     },
@@ -120,6 +113,13 @@
       "source": "dual_arm_commercial_consensus"
     },
     {
+      "slug": "gemma-api-pricing",
+      "live_models": 16,
+      "top_query": "google gemma open-weight api pricing comparison",
+      "top_score": 500,
+      "source": "catalog_verified_standby"
+    },
+    {
       "slug": "coding-llm-api-pricing",
       "live_models": 6,
       "top_query": "coding llm api pricing (codestral, qwen-coder, codex)",
@@ -160,16 +160,16 @@
       "seed": "token cost"
     },
     {
+      "query": "token cost calculator",
+      "score": 1200,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
       "query": "cheapest llm api provider",
       "score": 1100,
       "source": "google_us_autocomplete",
       "seed": "cheapest llm api"
-    },
-    {
-      "query": "token cost calculator",
-      "score": 1000,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
     },
     {
       "query": "llm cost calculator",
@@ -179,7 +179,7 @@
     },
     {
       "query": "token cost ai",
-      "score": 800,
+      "score": 850,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
@@ -340,10 +340,10 @@
       "seed": "nemotron api pricing"
     },
     {
-      "query": "gemma api free",
+      "query": "mistral api pricing models",
       "score": 601,
       "source": "google_us_autocomplete",
-      "seed": "gemma api pricing"
+      "seed": "mistral api pricing"
     }
   ]
 }
