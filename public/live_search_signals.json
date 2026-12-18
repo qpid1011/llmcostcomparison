@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-17 22:18 UTC",
+  "updated_at_utc": "2026-12-18 05:40 UTC",
   "iso_week": "2026-W51",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -16,7 +16,7 @@
     "weekly_cap": 1,
     "added_this_week": 2,
     "allowed_this_run": 0,
-    "days_since_last_promotion": 1
+    "days_since_last_promotion": 2
   },
   "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 16,
