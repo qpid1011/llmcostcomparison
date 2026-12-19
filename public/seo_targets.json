@@ -268,16 +268,16 @@
       "seed": "token cost"
     },
     {
+      "query": "token cost calculator",
+      "score": 1200,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
       "query": "cheapest llm api provider",
       "score": 1100,
       "source": "google_us_autocomplete",
       "seed": "cheapest llm api"
-    },
-    {
-      "query": "token cost calculator",
-      "score": 1000,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
     },
     {
       "query": "llm cost calculator",
@@ -287,7 +287,7 @@
     },
     {
       "query": "token cost ai",
-      "score": 800,
+      "score": 850,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
@@ -400,12 +400,6 @@
       "seed": "qwen api pricing"
     },
     {
-      "query": "google api pricing gemini",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "google api pricing"
-    },
-    {
       "query": "anthropic api pricing models",
       "score": 601,
       "source": "google_us_autocomplete",
@@ -422,6 +416,12 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "deepseek api pricing"
+    },
+    {
+      "query": "hyperbolic api free",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "hyperbolic api pricing"
     }
   ],
   "queries_by_slug": {
@@ -430,8 +430,8 @@
       "llm cost per task",
       "llm api pricing comparison",
       "token cost claude",
-      "cheapest llm api provider",
-      "token cost calculator"
+      "token cost calculator",
+      "cheapest llm api provider"
     ],
     "llama-api-pricing": [
       "llama api free",
@@ -466,7 +466,7 @@
       "llm cost per task",
       "llm api pricing comparison",
       "token cost claude",
-      "cheapest llm api provider"
+      "token cost calculator"
     ],
     "gemini-vs-gpt-pricing": [
       "token cost chatgpt",
@@ -477,17 +477,17 @@
     ],
     "mistral-api-pricing": [
       "mistral ai pricing api",
-      "mistral api pricing models",
       "mistral ai pricing model",
-      "mistral api pricing vs openai",
-      "mistral api pricing ocr"
+      "mistral ai pricing ocr",
+      "mistral embedding api pricing",
+      "mistral document ai pricing"
     ],
     "claude-api-pricing": [
       "token cost claude",
       "claude vs gemini pricing api",
       "anthropic api pricing models",
       "deepseek api pricing vs claude",
-      "token cost calculator claude"
+      "claude vs gemini cost"
     ],
     "inference-cloud-pricing": [
       "cloud inference cost",
