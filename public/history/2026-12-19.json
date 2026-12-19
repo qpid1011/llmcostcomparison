@@ -1,9 +1,9 @@
 {
   "date_utc": "2026-12-19",
-  "updated_at_utc": "2026-12-19 05:29 UTC",
+  "updated_at_utc": "2026-12-19 12:35 UTC",
   "summary": {
     "curated_offers": 228,
-    "total_models_scanned": 4779,
+    "total_models_scanned": 4780,
     "providers_tracked": 25,
     "inference_clouds_tracked": 12,
     "lowest_blended_per_1m_usd": 0.006
@@ -12,10 +12,10 @@
     "Frontier Reasoning": {
       "proprietary_baseline": {
         "provider_name": "xAI",
-        "model_name": "SpaceXSI: Grok 4.7",
-        "input_per_1m_usd": 2.0,
-        "output_per_1m_usd": 6.0,
-        "blended_per_1m_usd": 3.0
+        "model_name": "SpaceXSI: Grok 4.20",
+        "input_per_1m_usd": 1.25,
+        "output_per_1m_usd": 2.5,
+        "blended_per_1m_usd": 1.5625
       },
       "open_weight_clouds": [
         {
