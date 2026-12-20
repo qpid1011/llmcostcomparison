@@ -1,11 +1,11 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-19 21:30 UTC",
+  "updated_at_utc": "2026-12-20 05:23 UTC",
   "iso_week": "2026-W51",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
-  "total_signals_collected": 184,
+  "total_signals_collected": 202,
   "active_subpages_count": 12,
   "adaptive_gate": {
     "gate_state": "CAUTIOUS_1_PER_WEEK",
@@ -16,7 +16,7 @@
     "weekly_cap": 1,
     "added_this_week": 2,
     "allowed_this_run": 0,
-    "days_since_last_promotion": 3
+    "days_since_last_promotion": 4
   },
   "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 16,
@@ -292,6 +292,12 @@
       "seed": "qwen api pricing"
     },
     {
+      "query": "google api pricing gemini",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "google api pricing"
+    },
+    {
       "query": "anthropic api pricing models",
       "score": 601,
       "source": "google_us_autocomplete",
@@ -338,12 +344,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "gemma api pricing"
-    },
-    {
-      "query": "gpt api pricing models",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "gpt api pricing"
     }
   ]
 }

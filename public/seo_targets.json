@@ -400,6 +400,12 @@
       "seed": "qwen api pricing"
     },
     {
+      "query": "google api pricing gemini",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "google api pricing"
+    },
+    {
       "query": "anthropic api pricing models",
       "score": 601,
       "source": "google_us_autocomplete",
@@ -416,12 +422,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "deepseek api pricing"
-    },
-    {
-      "query": "hyperbolic api free",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "hyperbolic api pricing"
     }
   ],
   "queries_by_slug": {
@@ -477,10 +477,10 @@
     ],
     "mistral-api-pricing": [
       "mistral ai pricing api",
+      "mistral api pricing models",
       "mistral ai pricing model",
-      "mistral ai pricing ocr",
-      "mistral embedding api pricing",
-      "mistral document ai pricing"
+      "mistral api pricing vs openai",
+      "mistral api pricing ocr"
     ],
     "claude-api-pricing": [
       "token cost claude",
