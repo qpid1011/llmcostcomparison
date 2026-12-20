@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-20 12:41 UTC",
+  "updated_at_utc": "2026-12-20 21:47 UTC",
   "iso_week": "2026-W51",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -31,7 +31,7 @@
     {
       "slug": "embedding-api-pricing",
       "live_models": 17,
-      "top_query": "embedding api pricing openai",
+      "top_query": "embedding api free",
       "top_score": 601,
       "source": "google_us_autocomplete"
     },
@@ -80,7 +80,7 @@
     {
       "slug": "nebius-llm-pricing",
       "live_models": 7,
-      "top_query": "nebius ai price target",
+      "top_query": "nebius ai studio pricing",
       "top_score": 601,
       "source": "google_us_autocomplete"
     },
@@ -167,6 +167,12 @@
     },
     {
       "query": "token cost calculator",
+      "score": 1001,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
+      "query": "token cost over time",
       "score": 1000,
       "source": "google_us_autocomplete",
       "seed": "token cost"
@@ -226,7 +232,7 @@
       "seed": "inference cloud pricing"
     },
     {
-      "query": "embedding api pricing openai",
+      "query": "embedding api free",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "embedding api pricing"
@@ -280,22 +286,22 @@
       "seed": "baseten api pricing"
     },
     {
-      "query": "nebius ai price target",
+      "query": "nebius ai studio pricing",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "nebius ai pricing"
-    },
-    {
-      "query": "qwen api pricing vs deepseek",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "qwen api pricing"
     },
     {
       "query": "google api pricing gemini",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "google api pricing"
+    },
+    {
+      "query": "qwen api pricing vs deepseek",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "qwen api pricing"
     },
     {
       "query": "anthropic api pricing models",
@@ -338,12 +344,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "nemotron api pricing"
-    },
-    {
-      "query": "gemma api free",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "gemma api pricing"
     }
   ]
 }

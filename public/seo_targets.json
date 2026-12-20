@@ -275,6 +275,12 @@
     },
     {
       "query": "token cost calculator",
+      "score": 1001,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
+      "query": "token cost over time",
       "score": 1000,
       "source": "google_us_autocomplete",
       "seed": "token cost"
@@ -334,7 +340,7 @@
       "seed": "inference cloud pricing"
     },
     {
-      "query": "embedding api pricing openai",
+      "query": "embedding api free",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "embedding api pricing"
@@ -388,22 +394,22 @@
       "seed": "baseten api pricing"
     },
     {
-      "query": "nebius ai price target",
+      "query": "nebius ai studio pricing",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "nebius ai pricing"
-    },
-    {
-      "query": "qwen api pricing vs deepseek",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "qwen api pricing"
     },
     {
       "query": "google api pricing gemini",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "google api pricing"
+    },
+    {
+      "query": "qwen api pricing vs deepseek",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "qwen api pricing"
     },
     {
       "query": "anthropic api pricing models",
@@ -416,12 +422,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "mistral ai pricing"
-    },
-    {
-      "query": "deepseek api pricing vs claude",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "deepseek api pricing"
     }
   ],
   "queries_by_slug": {
@@ -436,9 +436,9 @@
     "llama-api-pricing": [
       "llama api free",
       "llama api free tier",
-      "llama api free key",
       "meta llama api pricing",
-      "llama 4 api pricing"
+      "llama 4 api pricing",
+      "llama 3 api pricing"
     ],
     "deepseek-api-pricing": [
       "deepseek vs openai pricing comparison",
@@ -448,10 +448,10 @@
       "deepseek vs openai cost"
     ],
     "openai-vs-anthropic-pricing": [
-      "embedding api pricing openai",
       "deepseek vs openai pricing comparison",
       "openai api pricing free",
       "anthropic api pricing models",
+      "openai embedding api pricing",
       "deepseek vs openai cost"
     ],
     "qwen-api-pricing": [
@@ -470,17 +470,17 @@
     ],
     "gemini-vs-gpt-pricing": [
       "token cost chatgpt",
-      "embedding api pricing openai",
       "deepseek vs openai pricing comparison",
       "claude vs gemini pricing api",
-      "openai api pricing free"
+      "openai api pricing free",
+      "google api pricing gemini"
     ],
     "mistral-api-pricing": [
       "mistral ai pricing api",
       "mistral api pricing models",
       "mistral ai pricing model",
       "mistral api pricing vs openai",
-      "mistral api pricing ocr"
+      "mistral api pricing vs deepseek"
     ],
     "claude-api-pricing": [
       "token cost claude",
@@ -497,11 +497,11 @@
       "novita ai api pricing"
     ],
     "deepseek-vs-openai-pricing": [
-      "embedding api pricing openai",
       "deepseek vs openai pricing comparison",
       "openai api pricing free",
       "qwen api pricing vs deepseek",
-      "deepseek api pricing vs claude"
+      "deepseek api pricing vs claude",
+      "glm api pricing vs deepseek"
     ],
     "deepinfra-pricing": [
       "deepinfra api free",
@@ -512,9 +512,9 @@
     "together-ai-pricing": [
       "together ai pricing models",
       "together ai pricing calculator",
-      "together ai pricing reddit",
-      "together ai pricing api",
-      "together ai price per share"
+      "together ai price per share",
+      "together ai api pricing",
+      "together ai gpu pricing"
     ]
   }
 }
