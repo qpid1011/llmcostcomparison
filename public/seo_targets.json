@@ -184,6 +184,30 @@
       "provider_ids": [
         "together_ai"
       ]
+    },
+    {
+      "slug": "fireworks-ai-pricing",
+      "nav_label": "Fireworks AI Pricing",
+      "target_query": "Fireworks AI Serverless Token Pricing Index",
+      "title": "Fireworks AI Pricing \u2014 Serverless LLM $/1M Token Rates (2026 Live)",
+      "h1": "Fireworks AI Serverless LLM API Pricing",
+      "lead": "Side-by-side $/1M input, output, and 3:1 blended token pricing across Fireworks AI serverless DeepSeek, Llama, Qwen, Mixtral, and embedding models.",
+      "match_mode": "providers",
+      "quantization_note": "Fireworks AI serves FireAttention FP8 and BF16 open-weight models with fast cold-starts, multi-LoRA serving, prompt caching, and SOC2/HIPAA Zero-Data-Retention (ZDR) enterprise controls.",
+      "provider_ids": [
+        "fireworks_ai"
+      ]
+    },
+    {
+      "slug": "embedding-api-pricing",
+      "nav_label": "Embedding API Pricing",
+      "target_query": "Text Embedding API Pricing ($/1M Tokens Ranked)",
+      "title": "Text Embedding API Pricing Ranked by $/1M Tokens (2026 Live)",
+      "h1": "LLM & Vector Embedding API Pricing Comparison",
+      "lead": "Compare live $/1M token vector embedding rates across OpenAI text-embedding-3, Cohere, Fireworks AI, Together AI, Nebius, and Novita BGE/Nomic/GTE endpoints.",
+      "match_mode": "tier",
+      "quantization_note": "Embedding APIs bill purely on input tokens (0 output tokens). Evaluate vector dimensions (256\u20133072d), Matryoshka truncation, MTEB retrieval recall, batch indexing throughput, and Zero-Data-Retention (ZDR) terms.",
+      "tier_name": "Embedding"
     }
   ],
   "auto_promotions": [
@@ -240,6 +264,24 @@
       "trigger_score": 601,
       "trigger_source": "google_us_autocomplete",
       "live_models_verified": 17
+    },
+    {
+      "slug": "fireworks-ai-pricing",
+      "iso_week": "2026-W52",
+      "promoted_at_utc": "2026-12-21 05:56 UTC",
+      "trigger_query": "fireworks ai pricing reddit",
+      "trigger_score": 601,
+      "trigger_source": "google_us_autocomplete",
+      "live_models_verified": 17
+    },
+    {
+      "slug": "embedding-api-pricing",
+      "iso_week": "2026-W52",
+      "promoted_at_utc": "2026-12-21 05:56 UTC",
+      "trigger_query": "embedding api free",
+      "trigger_score": 601,
+      "trigger_source": "google_us_autocomplete",
+      "live_models_verified": 17
     }
   ],
   "observed_gsc_queries": [
@@ -275,12 +317,6 @@
     },
     {
       "query": "token cost calculator",
-      "score": 1001,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
-      "query": "token cost over time",
       "score": 1000,
       "source": "google_us_autocomplete",
       "seed": "token cost"
@@ -400,16 +436,16 @@
       "seed": "nebius ai pricing"
     },
     {
-      "query": "google api pricing gemini",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "google api pricing"
-    },
-    {
       "query": "qwen api pricing vs deepseek",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "qwen api pricing"
+    },
+    {
+      "query": "google api pricing gemini",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "google api pricing"
     },
     {
       "query": "anthropic api pricing models",
@@ -422,6 +458,12 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "mistral ai pricing"
+    },
+    {
+      "query": "deepseek api pricing vs claude",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "deepseek api pricing"
     }
   ],
   "queries_by_slug": {
@@ -477,10 +519,10 @@
     ],
     "mistral-api-pricing": [
       "mistral ai pricing api",
-      "mistral api pricing models",
       "mistral ai pricing model",
-      "mistral api pricing vs openai",
-      "mistral api pricing vs deepseek"
+      "mistral ai pricing ocr",
+      "mistral ai cost api",
+      "mistral embedding api pricing"
     ],
     "claude-api-pricing": [
       "token cost claude",
@@ -515,6 +557,20 @@
       "together ai price per share",
       "together ai api pricing",
       "together ai gpu pricing"
+    ],
+    "fireworks-ai-pricing": [
+      "fireworks ai pricing reddit",
+      "fireworks ai model pricing",
+      "fireworks ai api pricing",
+      "fireworks ai gpu pricing",
+      "fireworks ai serverless pricing"
+    ],
+    "embedding-api-pricing": [
+      "embedding api free",
+      "openai embedding api pricing",
+      "gemini embedding api pricing",
+      "google embedding api pricing",
+      "cohere embedding api pricing"
     ]
   }
 }
