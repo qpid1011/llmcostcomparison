@@ -1,43 +1,24 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-21 05:56 UTC",
+  "updated_at_utc": "2026-12-21 15:51 UTC",
   "iso_week": "2026-W52",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
-  "total_signals_collected": 194,
+  "total_signals_collected": 202,
   "active_subpages_count": 14,
   "adaptive_gate": {
-    "gate_state": "GREEN_EXPAND",
+    "gate_state": "CAUTIOUS_1_PER_WEEK",
     "sensor_mode": "baseline_pacer",
     "indexed_count": 8,
-    "sitemap_urls_checked": 13,
-    "indexed_ratio": 0.615,
-    "weekly_cap": 2,
-    "added_this_week": 0,
-    "allowed_this_run": 2,
-    "days_since_last_promotion": 5
+    "sitemap_urls_checked": 15,
+    "indexed_ratio": 0.533,
+    "weekly_cap": 1,
+    "added_this_week": 2,
+    "allowed_this_run": 0,
+    "days_since_last_promotion": 0
   },
-  "newly_promoted_this_run": [
-    {
-      "slug": "fireworks-ai-pricing",
-      "iso_week": "2026-W52",
-      "promoted_at_utc": "2026-12-21 05:56 UTC",
-      "trigger_query": "fireworks ai pricing reddit",
-      "trigger_score": 601,
-      "trigger_source": "google_us_autocomplete",
-      "live_models_verified": 17
-    },
-    {
-      "slug": "embedding-api-pricing",
-      "iso_week": "2026-W52",
-      "promoted_at_utc": "2026-12-21 05:56 UTC",
-      "trigger_query": "embedding api free",
-      "trigger_score": 601,
-      "trigger_source": "google_us_autocomplete",
-      "live_models_verified": 17
-    }
-  ],
+  "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 14,
   "candidate_pool_ready": [
     {
