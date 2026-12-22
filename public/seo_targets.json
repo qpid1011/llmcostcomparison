@@ -310,16 +310,16 @@
       "seed": "token cost"
     },
     {
-      "query": "token cost calculator",
-      "score": 1200,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
       "query": "cheapest llm api provider",
       "score": 1100,
       "source": "google_us_autocomplete",
       "seed": "cheapest llm api"
+    },
+    {
+      "query": "token cost calculator",
+      "score": 1000,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
     },
     {
       "query": "llm cost calculator",
@@ -329,7 +329,7 @@
     },
     {
       "query": "token cost ai",
-      "score": 850,
+      "score": 800,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
@@ -436,16 +436,16 @@
       "seed": "nebius ai pricing"
     },
     {
-      "query": "qwen api pricing vs deepseek",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "qwen api pricing"
-    },
-    {
       "query": "google api pricing gemini",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "google api pricing"
+    },
+    {
+      "query": "qwen api pricing vs deepseek",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "qwen api pricing"
     },
     {
       "query": "anthropic api pricing models",
@@ -472,8 +472,8 @@
       "llm cost per task",
       "llm api pricing comparison",
       "token cost claude",
-      "token cost calculator",
-      "cheapest llm api provider"
+      "cheapest llm api provider",
+      "token cost calculator"
     ],
     "llama-api-pricing": [
       "llama api free",
@@ -508,7 +508,7 @@
       "llm cost per task",
       "llm api pricing comparison",
       "token cost claude",
-      "token cost calculator"
+      "cheapest llm api provider"
     ],
     "gemini-vs-gpt-pricing": [
       "token cost chatgpt",
@@ -529,7 +529,7 @@
       "claude vs gemini pricing api",
       "anthropic api pricing models",
       "deepseek api pricing vs claude",
-      "claude vs gemini cost"
+      "token cost calculator claude"
     ],
     "inference-cloud-pricing": [
       "cloud inference cost",
