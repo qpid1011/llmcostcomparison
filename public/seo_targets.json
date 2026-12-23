@@ -310,44 +310,44 @@
       "seed": "token cost"
     },
     {
+      "query": "token cost calculator",
+      "score": 1200,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
       "query": "cheapest llm api provider",
       "score": 1100,
       "source": "google_us_autocomplete",
       "seed": "cheapest llm api"
     },
     {
-      "query": "token cost calculator",
-      "score": 1050,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
       "query": "llm cost calculator",
-      "score": 950,
+      "score": 900,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
     {
       "query": "token cost ai",
-      "score": 800,
+      "score": 900,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
     {
       "query": "llm cost per token",
-      "score": 701,
+      "score": 652,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
     {
       "query": "llm cost vs performance chart",
-      "score": 700,
+      "score": 651,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
     {
       "query": "llm cost comparison chart",
-      "score": 602,
+      "score": 650,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
@@ -436,16 +436,16 @@
       "seed": "nebius ai pricing"
     },
     {
-      "query": "google api pricing gemini",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "google api pricing"
-    },
-    {
       "query": "qwen api pricing vs deepseek",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "qwen api pricing"
+    },
+    {
+      "query": "google api pricing gemini",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "google api pricing"
     },
     {
       "query": "anthropic api pricing models",
@@ -472,8 +472,8 @@
       "llm cost per task",
       "llm api pricing comparison",
       "token cost claude",
-      "cheapest llm api provider",
-      "token cost calculator"
+      "token cost calculator",
+      "cheapest llm api provider"
     ],
     "llama-api-pricing": [
       "llama api free",
@@ -508,7 +508,7 @@
       "llm cost per task",
       "llm api pricing comparison",
       "token cost claude",
-      "cheapest llm api provider"
+      "token cost calculator"
     ],
     "gemini-vs-gpt-pricing": [
       "token cost chatgpt",
