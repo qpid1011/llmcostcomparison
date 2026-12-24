@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-24 06:27 UTC",
+  "updated_at_utc": "2026-12-24 19:00 UTC",
   "iso_week": "2026-W52",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -122,28 +122,10 @@
   ],
   "top_live_queries": [
     {
-      "query": "token cost claude",
-      "score": 1253,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
-      "query": "token cost calculator",
-      "score": 1252,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
       "query": "llm cost comparison",
       "score": 1251,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
-    },
-    {
-      "query": "token cost over time",
-      "score": 1251,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
     },
     {
       "query": "llm cost per task",
@@ -158,8 +140,14 @@
       "seed": "llm api pricing"
     },
     {
-      "query": "token cost trend",
+      "query": "token cost claude",
       "score": 1250,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
+      "query": "token cost calculator",
+      "score": 1200,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
@@ -177,7 +165,7 @@
     },
     {
       "query": "token cost ai",
-      "score": 800,
+      "score": 900,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
@@ -330,6 +318,18 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "llama api pricing"
+    },
+    {
+      "query": "nemotron api free",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "nemotron api pricing"
+    },
+    {
+      "query": "gemma api free",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "gemma api pricing"
     }
   ]
 }
