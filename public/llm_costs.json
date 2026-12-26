@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
-  "updated_at_utc": "2026-12-26 06:19 UTC",
-  "updated_epoch": 1798265947,
+  "updated_at_utc": "2026-12-26 13:29 UTC",
+  "updated_epoch": 1798291779,
   "stale_warning": false,
   "summary": {
     "curated_offers": 228,
@@ -1344,6 +1344,23 @@
       "source": "openrouter_live"
     },
     {
+      "provider_id": "deepseek",
+      "provider_name": "DeepSeek",
+      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "provider_category": "Model Lab",
+      "model_id": "deepseek/deepseek-v4.1-flash",
+      "model_name": "DeepSeek: DeepSeek V4.1 Flash",
+      "family": "DeepSeek",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 1048576,
+      "context_label": "1M",
+      "input_per_1m_usd": 0.05,
+      "output_per_1m_usd": 0.24,
+      "blended_per_1m_usd": 0.0975,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "openai",
       "provider_name": "OpenAI",
       "provider_url": "https://openai.com/api/pricing/",
@@ -1990,6 +2007,23 @@
       "source": "openrouter_live"
     },
     {
+      "provider_id": "qwen",
+      "provider_name": "Qwen (Alibaba)",
+      "provider_url": "https://openrouter.ai/qwen",
+      "provider_category": "Model Lab",
+      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "model_name": "Qwen: Qwen3 30B A3B Instruct 2507",
+      "family": "Qwen",
+      "tier": "Fast 70B-8B",
+      "license_type": "Open-Weight",
+      "context_tokens": 262144,
+      "context_label": "262K",
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.3,
+      "blended_per_1m_usd": 0.1425,
+      "source": "openrouter_live"
+    },
+    {
       "provider_id": "z-ai",
       "provider_name": "Z.ai (GLM)",
       "provider_url": "https://openrouter.ai/z-ai",
@@ -2021,23 +2055,6 @@
       "input_per_1m_usd": 0.096,
       "output_per_1m_usd": 0.296,
       "blended_per_1m_usd": 0.146,
-      "source": "openrouter_live"
-    },
-    {
-      "provider_id": "qwen",
-      "provider_name": "Qwen (Alibaba)",
-      "provider_url": "https://openrouter.ai/qwen",
-      "provider_category": "Model Lab",
-      "model_id": "qwen/qwen3-30b-a3b-instruct-2507",
-      "model_name": "Qwen: Qwen3 30B A3B Instruct 2507",
-      "family": "Qwen",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.1,
-      "output_per_1m_usd": 0.3,
-      "blended_per_1m_usd": 0.15,
       "source": "openrouter_live"
     },
     {
@@ -2668,23 +2685,6 @@
       "output_per_1m_usd": 0.5,
       "blended_per_1m_usd": 0.2375,
       "source": "litellm_direct"
-    },
-    {
-      "provider_id": "deepseek",
-      "provider_name": "DeepSeek",
-      "provider_url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "provider_category": "Model Lab",
-      "model_id": "deepseek/deepseek-v4.1-flash",
-      "model_name": "DeepSeek: DeepSeek V4.1 Flash",
-      "family": "DeepSeek",
-      "tier": "Fast 70B-8B",
-      "license_type": "Open-Weight",
-      "context_tokens": 1048576,
-      "context_label": "1M",
-      "input_per_1m_usd": 0.13,
-      "output_per_1m_usd": 0.59,
-      "blended_per_1m_usd": 0.245,
-      "source": "openrouter_live"
     },
     {
       "provider_id": "openai",
