@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
-  "updated_at_utc": "2026-12-27 06:07 UTC",
-  "updated_epoch": 1798351664,
+  "updated_at_utc": "2026-12-27 13:43 UTC",
+  "updated_epoch": 1798378982,
   "stale_warning": false,
   "summary": {
     "curated_offers": 228,
@@ -1070,6 +1070,23 @@
       "output_per_1m_usd": 0.0,
       "blended_per_1m_usd": 0.075,
       "source": "litellm_direct"
+    },
+    {
+      "provider_id": "google",
+      "provider_name": "Google",
+      "provider_url": "https://ai.google.dev/pricing",
+      "provider_category": "Frontier Lab",
+      "model_id": "google/gemma-4-31b-it",
+      "model_name": "Google: Gemma 4 31B",
+      "family": "Gemma",
+      "tier": "Frontier Reasoning",
+      "license_type": "Open-Weight",
+      "context_tokens": 262144,
+      "context_label": "262K",
+      "input_per_1m_usd": 0.069,
+      "output_per_1m_usd": 0.116,
+      "blended_per_1m_usd": 0.0808,
+      "source": "openrouter_live"
     },
     {
       "provider_id": "google",
@@ -2685,23 +2702,6 @@
       "output_per_1m_usd": 0.5,
       "blended_per_1m_usd": 0.2375,
       "source": "litellm_direct"
-    },
-    {
-      "provider_id": "google",
-      "provider_name": "Google",
-      "provider_url": "https://ai.google.dev/pricing",
-      "provider_category": "Frontier Lab",
-      "model_id": "google/gemma-4-31b-it",
-      "model_name": "Google: Gemma 4 31B",
-      "family": "Gemma",
-      "tier": "Frontier Reasoning",
-      "license_type": "Open-Weight",
-      "context_tokens": 262144,
-      "context_label": "262K",
-      "input_per_1m_usd": 0.2,
-      "output_per_1m_usd": 0.4,
-      "blended_per_1m_usd": 0.25,
-      "source": "openrouter_live"
     },
     {
       "provider_id": "openai",
