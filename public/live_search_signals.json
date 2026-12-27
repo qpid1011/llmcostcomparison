@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-26 22:09 UTC",
+  "updated_at_utc": "2026-12-27 06:07 UTC",
   "iso_week": "2026-W52",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -16,7 +16,7 @@
     "weekly_cap": 2,
     "added_this_week": 2,
     "allowed_this_run": 0,
-    "days_since_last_promotion": 5
+    "days_since_last_promotion": 6
   },
   "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 14,
@@ -128,6 +128,12 @@
       "seed": "llm cost"
     },
     {
+      "query": "token cost for ai",
+      "score": 1251,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
       "query": "llm cost per task",
       "score": 1250,
       "source": "google_us_autocomplete",
@@ -162,12 +168,6 @@
       "score": 900,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
-    },
-    {
-      "query": "token cost ai",
-      "score": 800,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
     },
     {
       "query": "llm cost per token",
