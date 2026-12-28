@@ -208,6 +208,32 @@
       "match_mode": "tier",
       "quantization_note": "Embedding APIs bill purely on input tokens (0 output tokens). Evaluate vector dimensions (256\u20133072d), Matryoshka truncation, MTEB retrieval recall, batch indexing throughput, and Zero-Data-Retention (ZDR) terms.",
       "tier_name": "Embedding"
+    },
+    {
+      "slug": "gemma-api-pricing",
+      "nav_label": "Gemma API Pricing",
+      "target_query": "Google Gemma Open-Weight API Pricing Comparison",
+      "title": "Gemma API Pricing Across Inference Clouds (2026 Live $/1M)",
+      "h1": "Google Gemma API Token Pricing Comparison",
+      "lead": "Compare live $/1M input, output, and 3:1 blended token pricing for Gemma 3 and Gemma 2 open-weight models across Google AI, DeepInfra, Together AI, Fireworks, and Nebius.",
+      "match_mode": "keyword",
+      "quantization_note": "Gemma open-weight models (4B to 27B) deliver compact multimodal and multilingual efficiency. Verify BF16 vs FP8 precision, vision token billing, context caps, and provider Zero-Data-Retention (ZDR) policies.",
+      "keywords": [
+        "gemma"
+      ]
+    },
+    {
+      "slug": "openai-api-pricing",
+      "nav_label": "OpenAI API Pricing",
+      "target_query": "OpenAI GPT & Codex API Token Pricing",
+      "title": "OpenAI API Pricing & Token Cost Calculator (2026 Live $/1M)",
+      "h1": "OpenAI GPT & Codex API Token Pricing",
+      "lead": "Compare live $/1M input, output, and 3:1 blended token prices across OpenAI GPT Frontier, Mini, Nano, and Codex API endpoints.",
+      "match_mode": "providers",
+      "quantization_note": "OpenAI API pricing includes prompt-caching read discounts (up to 50\u201375% off cached input tokens) and Batch API 50% async discounts. Verify long-context billing rules and enterprise Zero-Data-Retention (ZDR) eligibility.",
+      "provider_ids": [
+        "openai"
+      ]
     }
   ],
   "auto_promotions": [
@@ -282,6 +308,24 @@
       "trigger_score": 601,
       "trigger_source": "google_us_autocomplete",
       "live_models_verified": 17
+    },
+    {
+      "slug": "gemma-api-pricing",
+      "iso_week": "2026-W53",
+      "promoted_at_utc": "2026-12-28 07:02 UTC",
+      "trigger_query": "gemma api free",
+      "trigger_score": 601,
+      "trigger_source": "google_us_autocomplete",
+      "live_models_verified": 16
+    },
+    {
+      "slug": "openai-api-pricing",
+      "iso_week": "2026-W53",
+      "promoted_at_utc": "2026-12-28 07:02 UTC",
+      "trigger_query": "deepseek vs openai pricing comparison",
+      "trigger_score": 601,
+      "trigger_source": "google_us_autocomplete",
+      "live_models_verified": 14
     }
   ],
   "observed_gsc_queries": [
@@ -310,16 +354,16 @@
       "seed": "token cost"
     },
     {
-      "query": "token cost calculator",
-      "score": 1200,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
       "query": "cheapest llm api provider",
       "score": 1100,
       "source": "google_us_autocomplete",
       "seed": "cheapest llm api"
+    },
+    {
+      "query": "token cost calculator",
+      "score": 1050,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
     },
     {
       "query": "llm cost calculator",
@@ -329,7 +373,7 @@
     },
     {
       "query": "token cost ai",
-      "score": 900,
+      "score": 800,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
@@ -436,16 +480,16 @@
       "seed": "nebius ai pricing"
     },
     {
-      "query": "qwen api pricing vs deepseek",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "qwen api pricing"
-    },
-    {
       "query": "google api pricing gemini",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "google api pricing"
+    },
+    {
+      "query": "qwen api pricing vs deepseek",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "qwen api pricing"
     },
     {
       "query": "anthropic api pricing models",
@@ -472,8 +516,8 @@
       "llm cost per task",
       "llm api pricing comparison",
       "token cost claude",
-      "token cost calculator",
-      "cheapest llm api provider"
+      "cheapest llm api provider",
+      "token cost calculator"
     ],
     "llama-api-pricing": [
       "llama api free",
@@ -508,7 +552,7 @@
       "llm cost per task",
       "llm api pricing comparison",
       "token cost claude",
-      "token cost calculator"
+      "cheapest llm api provider"
     ],
     "gemini-vs-gpt-pricing": [
       "token cost chatgpt",
@@ -571,6 +615,20 @@
       "gemini embedding api pricing",
       "google embedding api pricing",
       "cohere embedding api pricing"
+    ],
+    "gemma-api-pricing": [
+      "gemma api free",
+      "gemma api free tier",
+      "gemma 4 api pricing",
+      "gemma 3 api pricing",
+      "google gemma api pricing"
+    ],
+    "openai-api-pricing": [
+      "deepseek vs openai pricing comparison",
+      "openai api pricing free",
+      "openai embedding api pricing",
+      "deepseek vs openai cost",
+      "openai api pricing models"
     ]
   }
 }
