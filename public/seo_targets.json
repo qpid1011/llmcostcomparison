@@ -498,16 +498,16 @@
       "seed": "anthropic api pricing"
     },
     {
-      "query": "mistral ai pricing api",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "mistral ai pricing"
-    },
-    {
       "query": "deepseek api pricing vs claude",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "deepseek api pricing"
+    },
+    {
+      "query": "mistral ai pricing api",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "mistral ai pricing"
     }
   ],
   "queries_by_slug": {

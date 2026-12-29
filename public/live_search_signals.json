@@ -1,7 +1,7 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-28 22:47 UTC",
+  "updated_at_utc": "2026-12-29 07:28 UTC",
   "iso_week": "2026-W53",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
@@ -16,7 +16,7 @@
     "weekly_cap": 1,
     "added_this_week": 2,
     "allowed_this_run": 0,
-    "days_since_last_promotion": 0
+    "days_since_last_promotion": 1
   },
   "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 12,
@@ -276,16 +276,16 @@
       "seed": "anthropic api pricing"
     },
     {
-      "query": "mistral ai pricing api",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "mistral ai pricing"
-    },
-    {
       "query": "deepseek api pricing vs claude",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "deepseek api pricing"
+    },
+    {
+      "query": "mistral ai pricing api",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "mistral ai pricing"
     },
     {
       "query": "hyperbolic api free",
