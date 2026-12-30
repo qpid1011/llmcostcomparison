@@ -414,6 +414,12 @@
       "seed": "token cost"
     },
     {
+      "query": "cloud inference cost",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "inference cloud pricing"
+    },
+    {
       "query": "embedding api free",
       "score": 601,
       "source": "google_us_autocomplete",
@@ -438,12 +444,6 @@
       "seed": "fireworks ai pricing"
     },
     {
-      "query": "together ai pricing models",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "together ai pricing"
-    },
-    {
       "query": "deepinfra api free",
       "score": 601,
       "source": "google_us_autocomplete",
@@ -460,12 +460,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "novita ai pricing"
-    },
-    {
-      "query": "baseten model api pricing",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "baseten api pricing"
     },
     {
       "query": "nebius ai studio pricing",
@@ -492,22 +486,28 @@
       "seed": "anthropic api pricing"
     },
     {
-      "query": "deepseek api pricing vs claude",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "deepseek api pricing"
-    },
-    {
       "query": "mistral ai pricing api",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "mistral ai pricing"
     },
     {
+      "query": "deepseek api pricing vs claude",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "deepseek api pricing"
+    },
+    {
       "query": "hyperbolic api free",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "hyperbolic api pricing"
+    },
+    {
+      "query": "sambanova api free",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "sambanova api pricing"
     }
   ],
   "queries_by_slug": {
@@ -518,13 +518,6 @@
       "token cost claude",
       "cheapest llm api provider",
       "token cost calculator"
-    ],
-    "llama-api-pricing": [
-      "llama api free",
-      "llama api free tier",
-      "meta llama api pricing",
-      "llama 4 api pricing",
-      "llama 3 api pricing"
     ],
     "deepseek-api-pricing": [
       "deepseek vs openai pricing comparison",
@@ -576,11 +569,11 @@
       "claude vs gemini cost"
     ],
     "inference-cloud-pricing": [
+      "cloud inference cost",
       "fireworks ai pricing reddit",
-      "together ai pricing models",
       "deepinfra api free",
       "novita ai api pricing",
-      "baseten model api pricing"
+      "nebius ai studio pricing"
     ],
     "deepseek-vs-openai-pricing": [
       "deepseek vs openai pricing comparison",
@@ -594,13 +587,6 @@
       "deepinfra api cost",
       "deepinfra pricing",
       "deepinfra api documentation"
-    ],
-    "together-ai-pricing": [
-      "together ai pricing models",
-      "together ai pricing calculator",
-      "together ai price per share",
-      "together ai api pricing",
-      "together ai gpu pricing"
     ],
     "fireworks-ai-pricing": [
       "fireworks ai pricing reddit",
