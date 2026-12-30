@@ -1,11 +1,11 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2026-12-30 06:53 UTC",
+  "updated_at_utc": "2026-12-30 19:46 UTC",
   "iso_week": "2026-W53",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
-  "total_signals_collected": 181,
+  "total_signals_collected": 201,
   "active_subpages_count": 16,
   "adaptive_gate": {
     "gate_state": "CAUTIOUS_1_PER_WEEK",
@@ -21,6 +21,13 @@
   "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 12,
   "candidate_pool_ready": [
+    {
+      "slug": "baseten-api-pricing",
+      "live_models": 14,
+      "top_query": "baseten model api pricing",
+      "top_score": 601,
+      "source": "google_us_autocomplete"
+    },
     {
       "slug": "claude-vs-gemini-pricing",
       "live_models": 13,
@@ -73,23 +80,16 @@
     {
       "slug": "llama-vs-qwen-pricing",
       "live_models": 61,
-      "top_query": "meta llama vs alibaba qwen api cost comparison",
-      "top_score": 500,
-      "source": "catalog_verified_standby"
+      "top_query": "llama vs qwen api pricing",
+      "top_score": 541,
+      "source": "dual_arm_commercial_consensus"
     },
     {
       "slug": "together-vs-fireworks-pricing",
       "live_models": 34,
-      "top_query": "together ai vs fireworks ai token pricing benchmark",
-      "top_score": 500,
-      "source": "catalog_verified_standby"
-    },
-    {
-      "slug": "baseten-api-pricing",
-      "live_models": 14,
-      "top_query": "baseten model apis $/1m token cost index",
-      "top_score": 500,
-      "source": "catalog_verified_standby"
+      "top_query": "together vs fireworks api pricing",
+      "top_score": 541,
+      "source": "dual_arm_commercial_consensus"
     },
     {
       "slug": "coding-llm-api-pricing",
@@ -108,13 +108,19 @@
   ],
   "top_live_queries": [
     {
-      "query": "llm cost comparison",
+      "query": "llm cost per task",
       "score": 1251,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
     {
-      "query": "llm cost per task",
+      "query": "token cost claude",
+      "score": 1251,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
+      "query": "llm cost comparison",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
@@ -126,7 +132,7 @@
       "seed": "llm api pricing"
     },
     {
-      "query": "token cost claude",
+      "query": "token cost calculator",
       "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "token cost"
@@ -136,12 +142,6 @@
       "score": 1100,
       "source": "google_us_autocomplete",
       "seed": "cheapest llm api"
-    },
-    {
-      "query": "token cost calculator",
-      "score": 1100,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
     },
     {
       "query": "llm cost calculator",
@@ -157,13 +157,13 @@
     },
     {
       "query": "llm cost per token",
-      "score": 751,
+      "score": 801,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
     {
       "query": "llm cost vs performance chart",
-      "score": 750,
+      "score": 800,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
     },
@@ -174,7 +174,7 @@
       "seed": "llm cost"
     },
     {
-      "query": "llm cost per task comparison",
+      "query": "llm cost per task benchmark",
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
@@ -222,6 +222,12 @@
       "seed": "fireworks ai pricing"
     },
     {
+      "query": "together ai pricing models",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "together ai pricing"
+    },
+    {
       "query": "deepinfra api free",
       "score": 601,
       "source": "google_us_autocomplete",
@@ -238,6 +244,12 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "novita ai pricing"
+    },
+    {
+      "query": "baseten model api pricing",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "baseten api pricing"
     },
     {
       "query": "nebius ai studio pricing",
@@ -288,6 +300,12 @@
       "seed": "sambanova api pricing"
     },
     {
+      "query": "llama api free",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "llama api pricing"
+    },
+    {
       "query": "nemotron api free",
       "score": 601,
       "source": "google_us_autocomplete",
@@ -298,24 +316,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "gemma api pricing"
-    },
-    {
-      "query": "mistral api pricing models",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "mistral api pricing"
-    },
-    {
-      "query": "glm api pricing vs deepseek",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "glm api pricing"
-    },
-    {
-      "query": "gpt api pricing models",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "gpt api pricing"
     }
   ]
 }
