@@ -336,7 +336,7 @@
       "seed": "llm cost"
     },
     {
-      "query": "token cost for ai",
+      "query": "token cost claude",
       "score": 1251,
       "source": "google_us_autocomplete",
       "seed": "token cost"
@@ -354,14 +354,8 @@
       "seed": "llm api pricing"
     },
     {
-      "query": "token cost claude",
-      "score": 1250,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
       "query": "token cost calculator",
-      "score": 1150,
+      "score": 1250,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
@@ -376,6 +370,12 @@
       "score": 950,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
+    },
+    {
+      "query": "token cost ai",
+      "score": 900,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
     },
     {
       "query": "llm cost per token",
@@ -426,12 +426,6 @@
       "seed": "embedding api pricing"
     },
     {
-      "query": "deepseek vs openai pricing comparison",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "deepseek vs openai pricing"
-    },
-    {
       "query": "claude vs gemini pricing api",
       "score": 601,
       "source": "google_us_autocomplete",
@@ -460,12 +454,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "openai api pricing"
-    },
-    {
-      "query": "novita ai api pricing",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "novita ai pricing"
     },
     {
       "query": "baseten model api pricing",
@@ -508,16 +496,28 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "deepseek api pricing"
+    },
+    {
+      "query": "hyperbolic api free",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "hyperbolic api pricing"
+    },
+    {
+      "query": "sambanova api free",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "sambanova api pricing"
     }
   ],
   "queries_by_slug": {
     "__home__": [
       "llm cost per task",
-      "token cost for ai",
+      "token cost claude",
       "llm cost comparison",
       "llm api pricing comparison",
-      "token cost claude",
-      "token cost calculator"
+      "token cost calculator",
+      "cheapest llm api provider"
     ],
     "llama-api-pricing": [
       "llama api free",
@@ -527,18 +527,18 @@
       "llama 3 api pricing"
     ],
     "deepseek-api-pricing": [
-      "deepseek vs openai pricing comparison",
       "qwen api pricing vs deepseek",
       "deepseek api pricing vs claude",
       "glm api pricing vs deepseek",
-      "deepseek vs openai cost"
+      "deepseek api pricing vs openai",
+      "deepseek api pricing official"
     ],
     "openai-vs-anthropic-pricing": [
-      "deepseek vs openai pricing comparison",
       "openai api pricing free",
       "anthropic api pricing models",
       "openai embedding api pricing",
-      "deepseek vs openai cost"
+      "openai api pricing models",
+      "anthropic api pricing claude models official"
     ],
     "qwen-api-pricing": [
       "qwen api pricing vs deepseek",
@@ -549,17 +549,17 @@
     ],
     "cheapest-llm-api": [
       "llm cost per task",
-      "token cost for ai",
+      "token cost claude",
       "llm cost comparison",
       "llm api pricing comparison",
-      "token cost claude"
+      "token cost calculator"
     ],
     "gemini-vs-gpt-pricing": [
       "token cost chatgpt",
-      "deepseek vs openai pricing comparison",
       "claude vs gemini pricing api",
       "openai api pricing free",
-      "google api pricing gemini"
+      "google api pricing gemini",
+      "gpt api pricing models"
     ],
     "mistral-api-pricing": [
       "mistral ai pricing api",
@@ -580,14 +580,14 @@
       "fireworks ai pricing reddit",
       "together ai pricing models",
       "deepinfra api free",
-      "novita ai api pricing"
+      "baseten model api pricing"
     ],
     "deepseek-vs-openai-pricing": [
-      "deepseek vs openai pricing comparison",
       "openai api pricing free",
       "qwen api pricing vs deepseek",
       "deepseek api pricing vs claude",
-      "glm api pricing vs deepseek"
+      "glm api pricing vs deepseek",
+      "openai embedding api pricing"
     ],
     "deepinfra-pricing": [
       "deepinfra api free",
@@ -624,11 +624,11 @@
       "google gemma api pricing"
     ],
     "openai-api-pricing": [
-      "deepseek vs openai pricing comparison",
       "openai api pricing free",
       "openai embedding api pricing",
-      "deepseek vs openai cost",
-      "openai api pricing models"
+      "openai api pricing models",
+      "deepseek api pricing vs openai",
+      "mistral api pricing vs openai"
     ]
   }
 }
