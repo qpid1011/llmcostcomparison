@@ -1,11 +1,11 @@
 {
   "site": "LLMCostComparison.com",
   "version": "5.5",
-  "updated_at_utc": "2027-01-01 20:09 UTC",
+  "updated_at_utc": "2027-01-02 06:50 UTC",
   "iso_week": "2026-W53",
   "gsc_auth_mode": "unconfigured",
   "seeds_polled": 32,
-  "total_signals_collected": 189,
+  "total_signals_collected": 201,
   "active_subpages_count": 16,
   "adaptive_gate": {
     "gate_state": "GREEN_EXPAND",
@@ -16,7 +16,7 @@
     "weekly_cap": 2,
     "added_this_week": 2,
     "allowed_this_run": 0,
-    "days_since_last_promotion": 4
+    "days_since_last_promotion": 5
   },
   "newly_promoted_this_run": [],
   "candidate_pool_ready_count": 12,
@@ -32,6 +32,13 @@
       "slug": "claude-vs-gemini-pricing",
       "live_models": 13,
       "top_query": "claude vs gemini pricing api",
+      "top_score": 601,
+      "source": "google_us_autocomplete"
+    },
+    {
+      "slug": "novita-ai-pricing",
+      "live_models": 11,
+      "top_query": "novita ai api pricing",
       "top_score": 601,
       "source": "google_us_autocomplete"
     },
@@ -85,23 +92,16 @@
       "source": "dual_arm_commercial_consensus"
     },
     {
-      "slug": "novita-ai-pricing",
-      "live_models": 11,
-      "top_query": "novita ai serverless llm api token pricing",
+      "slug": "grok-api-pricing",
+      "live_models": 5,
+      "top_query": "xai grok api token pricing & cost calculator",
       "top_score": 500,
       "source": "catalog_verified_standby"
     },
     {
       "slug": "coding-llm-api-pricing",
-      "live_models": 6,
-      "top_query": "coding llm api pricing (codestral, qwen-coder, codex)",
-      "top_score": 500,
-      "source": "catalog_verified_standby"
-    },
-    {
-      "slug": "grok-api-pricing",
       "live_models": 5,
-      "top_query": "xai grok api token pricing & cost calculator",
+      "top_query": "coding llm api pricing (codestral, qwen-coder, codex)",
       "top_score": 500,
       "source": "catalog_verified_standby"
     }
@@ -112,12 +112,6 @@
       "score": 1251,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
-    },
-    {
-      "query": "token cost claude",
-      "score": 1251,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
     },
     {
       "query": "llm cost comparison",
@@ -132,8 +126,14 @@
       "seed": "llm api pricing"
     },
     {
-      "query": "token cost calculator",
+      "query": "token cost claude",
       "score": 1250,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
+    },
+    {
+      "query": "token cost calculator",
+      "score": 1150,
       "source": "google_us_autocomplete",
       "seed": "token cost"
     },
@@ -150,12 +150,6 @@
       "seed": "llm cost"
     },
     {
-      "query": "token cost ai",
-      "score": 900,
-      "source": "google_us_autocomplete",
-      "seed": "token cost"
-    },
-    {
       "query": "llm cost per token",
       "score": 851,
       "source": "google_us_autocomplete",
@@ -166,6 +160,12 @@
       "score": 850,
       "source": "google_us_autocomplete",
       "seed": "llm cost"
+    },
+    {
+      "query": "token cost ai",
+      "score": 850,
+      "source": "google_us_autocomplete",
+      "seed": "token cost"
     },
     {
       "query": "llm cost comparison chart",
@@ -204,6 +204,12 @@
       "seed": "embedding api pricing"
     },
     {
+      "query": "deepseek vs openai pricing comparison",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "deepseek vs openai pricing"
+    },
+    {
       "query": "claude vs gemini pricing api",
       "score": 601,
       "source": "google_us_autocomplete",
@@ -232,6 +238,12 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "openai api pricing"
+    },
+    {
+      "query": "novita ai api pricing",
+      "score": 601,
+      "source": "google_us_autocomplete",
+      "seed": "novita ai pricing"
     },
     {
       "query": "baseten model api pricing",
@@ -304,18 +316,6 @@
       "score": 601,
       "source": "google_us_autocomplete",
       "seed": "gemma api pricing"
-    },
-    {
-      "query": "mistral api pricing models",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "mistral api pricing"
-    },
-    {
-      "query": "glm api pricing vs deepseek",
-      "score": 601,
-      "source": "google_us_autocomplete",
-      "seed": "glm api pricing"
     }
   ]
 }
